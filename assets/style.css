@@ -23,3 +23,15 @@ header{flex-wrap:wrap;padding:22px 0}.language-picker{display:flex;align-items:c
 .collection-page{padding:48px 0}.collection-page>.lead{margin-bottom:26px}.collection-card{background:#e8dfd2}.collection-card.joder{background:#ff785f}.collection-card.chit{background:#a4cdee}.collection-card h2,.collection-card h3{margin:.5em 0}.collection-card .app-link{margin:0}.collection-card .description{margin-bottom:12px}.catalog-store{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.catalog-store .button{white-space:normal}.collection-card .catalog-store{margin-top:auto;margin-bottom:0}
 
 .site-social{padding:26px 0 38px}.site-social ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}.site-social h2{margin:0}
+
+.site-social ul{gap:12px}
+.site-social-icon{display:block;width:44px;height:44px;border-radius:26%;background-image:url("social-icons.png");background-size:553% 209%;}
+.site-social-icon.shorts{background-position:0 0}
+.site-social-icon.instagram{background-position:25% 0}
+.site-social-icon.facebook{background-position:50% 0}
+.site-social-icon.tiktok{background-position:100% 0}
+.site-social-icon.youtube{background-position:0 100%}
+.site-store-badge{position:relative;display:block;width:min(46%,164px);isolation:isolate}
+.site-store-badge.apple{width:min(42%,146px)}
+.site-store-badge::before{content:"";position:absolute;z-index:-1;inset:5px 7px;background:#fff;border-radius:9px}
+.site-store-badge img{display:block;width:100%;height:auto}
