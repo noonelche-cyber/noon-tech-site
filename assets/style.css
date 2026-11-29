@@ -19,3 +19,7 @@ header{flex-wrap:wrap;padding:22px 0}.language-picker{display:flex;align-items:c
 .template-card:has(.kard-preview)>h3{height:84px;line-height:28px;display:flex;align-items:center;margin:8px 0 12px}.kard-preview figcaption{height:33px}.mock-kard{height:480px;display:flex;flex-direction:column;overflow:hidden}.mock-top,.mock-title{flex-shrink:0}.mock-title{min-height:76px}.mock-kard dl{flex:1;min-height:0;overflow-y:auto;scrollbar-gutter:stable;padding-right:7px;overscroll-behavior:contain;scrollbar-color:#78736d transparent;scrollbar-width:thin}.mock-kard dl:focus-visible{outline:2px solid #242326;outline-offset:2px}.bundle{height:570px}.bundle ul{overflow-y:auto;min-height:0;flex:1;width:100%;padding-right:8px}.bundle h3{min-height:64px}.bundle .button{flex-shrink:0}
 
 .espresiones{background:#b8dfa9}.espresiones h3{font-size:clamp(30px,3.5vw,46px);overflow-wrap:anywhere}
+
+.collection-page{padding:48px 0}.collection-page>.lead{margin-bottom:26px}.collection-card{background:#e8dfd2}.collection-card.joder{background:#ff785f}.collection-card.chit{background:#a4cdee}.collection-card h2,.collection-card h3{margin:.5em 0}.collection-card .app-link{margin:0}.collection-card .description{margin-bottom:12px}.catalog-store{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.catalog-store .button{white-space:normal}.collection-card .catalog-store{margin-top:auto;margin-bottom:0}
+
+.site-social{padding:26px 0 38px}.site-social ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}.site-social h2{margin:0}
