@@ -6,7 +6,6 @@
     "tag": "Español que no te enseñan en clase.",
     "description": "Spanish expressions, audio, games and an infinite rolodex. Learn the meaning, not just the words.",
     "image": "joder.png",
-    "store": null,
     "includedLanguages": [
       "fr",
       "en",
@@ -15,7 +14,12 @@
       "it",
       "nl"
     ],
-    "languageScope": "interface"
+    "languageScope": "interface",
+    "stores": {
+      "apple": "https://apps.apple.com/app/id6813019037",
+      "play": "https://play.google.com/store/apps/details?id=com.noontech.joder"
+    },
+    "category": "language"
   },
   {
     "id": "vosotros",
@@ -24,12 +28,13 @@
     "tag": "Spanish conjugation, without the bullshit.",
     "description": "Make Spanish verbs part of your everyday life. One conjugation at a time.",
     "image": "vosotros.png",
-    "store": null,
     "includedLanguages": [
       "fr",
       "es"
     ],
-    "languageScope": "bilingual content"
+    "languageScope": "bilingual content",
+    "category": "language",
+    "status": "In development"
   },
   {
     "id": "espresiones",
@@ -38,7 +43,6 @@
     "tag": "Spanish expressions, beyond the literal.",
     "description": "Understand expressions from Spain through their literal translation, meaning and examples. Save your favourites and discover an expression each day.",
     "image": "espresiones.png",
-    "store": null,
     "includedLanguages": [
       "es",
       "fr",
@@ -48,7 +52,9 @@
       "de",
       "pt"
     ],
-    "languageScope": "Spanish with 6 translation languages"
+    "languageScope": "Spanish with 6 translation languages",
+    "category": "language",
+    "status": "In development"
   },
   {
     "id": "trampa",
@@ -57,35 +63,99 @@
     "tag": "Las trampas del español.",
     "description": "Spot false friends, confusing sounds and regional meanings. Learn what Spanish really means, before it catches you out.",
     "image": "trampa.png",
-    "store": null,
     "includedLanguages": [
       "fr",
       "es"
     ],
-    "languageScope": "bilingual content"
+    "languageScope": "bilingual content",
+    "category": "language",
+    "status": "In development"
   },
   {
     "id": "kardash",
     "name": "KARD°ASH",
     "description": "Organise, show and share your information. Start with a blank template and make it your own.",
     "image": "kardash.png",
-    "store": null,
     "page": "apps/kardash/",
-    "templates": "apps/kardash/templates/"
+    "templates": "apps/kardash/templates/",
+    "category": "cool apps",
+    "status": "In development"
+  },
+  {
+    "id": "chit",
+    "name": "CHIT!",
+    "description": "Spoken Hebrew, with expressions, pronunciation, cultural notes and games.",
+    "image": "chit.png",
+    "stores": {
+      "apple": "https://apps.apple.com/app/id6813421499",
+      "play": "https://play.google.com/store/apps/details?id=com.noontech.chit"
+    },
+    "includedLanguages": [
+      "fr",
+      "en",
+      "es",
+      "ru",
+      "pt",
+      "he"
+    ],
+    "category": "language"
+  },
+  {
+    "id": "drek",
+    "name": "DREK!",
+    "description": "Explore expressive Yiddish words, their meanings and pronunciation.",
+    "status": "Prototype",
+    "category": "language"
+  },
+  {
+    "id": "refranes",
+    "name": "refranES!",
+    "description": "Discover Spanish proverbs and what they mean in context.",
+    "image": "refranes.png",
+    "category": "language",
+    "status": "In development"
+  },
+  {
+    "id": "nomino",
+    "name": "Nomino",
+    "description": "Explore names for a project, compare variations and save your favourites.",
+    "category": "cool apps",
+    "status": "In development"
+  },
+  {
+    "id": "yah-ctrl",
+    "name": "YAH! CTRL",
+    "description": "Control compatible speakers and manage groups, playback and volume.",
+    "status": "Prototype",
+    "category": "cool apps"
+  },
+  {
+    "id": "yah-brdg",
+    "name": "YAH! BRDG",
+    "description": "Send audio from files and radio streams to compatible speakers.",
+    "status": "Alpha",
+    "category": "cool apps"
+  },
+  {
+    "id": "yah-notch",
+    "name": "YAH! Notch",
+    "description": "See the current track, artist and artwork in a compact media bar.",
+    "status": "Prototype",
+    "category": "cool apps"
   },
   {
     "id": "kuku",
     "name": "KUKU",
-    "language": "Fun · Spanish insults",
-    "tag": "Characters that pop up and insult you.",
     "description": "Cartoon characters jump over your apps and insult you in Spanish, with lip-sync. Order your own: you, your pet or a creature.",
     "image": "kuku.png",
     "store": null,
+    "page": "apps/kuku/",
     "includedLanguages": [
       "en",
       "fr",
       "es"
     ],
-    "languageScope": "interface en/fr, lines in Spanish"
+    "category": "cool apps",
+    "status": "In development"
   }
 ]
