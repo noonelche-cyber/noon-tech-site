@@ -142,5 +142,20 @@
     "description": "See the current track, artist and artwork in a compact media bar.",
     "status": "Prototype",
     "category": "cool apps"
+  },
+  {
+    "id": "kuku",
+    "name": "KUKU",
+    "description": "Cartoon characters jump over your apps and insult you in Spanish, with lip-sync. Order your own: you, your pet or a creature.",
+    "image": "kuku.png",
+    "store": null,
+    "page": "apps/kuku/",
+    "includedLanguages": [
+      "en",
+      "fr",
+      "es"
+    ],
+    "category": "cool apps",
+    "status": "In development"
   }
 ]

@@ -49,3 +49,11 @@ Les compteurs distinguent interface et contenu bilingue : ¡JODER! propose 6 lan
 
 La présentation distingue la version Android en test (0.2.0), le portage iOS en préparation et les trois chantiers V3 (exemples/traductions, audio expressif et achat cadeau). Le comparatif réserve recherche en langue utilisateur, masquage, widget filtré, Suivant et ¡TAP! à ¡JODER!+. Les nouvelles chaînes sont traduites dans les six langues dans assets/i18n-extra.js. Aucun lien Store ni prix n’est inventé ; store reste null.
 
+
+## KUKU — décembre 2026
+
+- apps/kuku/ : présentation, les deux versions (KUKU avec Pelusa, Yaya et Sancho ; KUKU vierge, sans personnage intégré) et les personnages à télécharger (apps/kuku/characters/*.kuku).
+- apps/kuku/custom/ : personnage sur mesure (fonctionnement, prix, limites, formulaire). Le formulaire n'envoie rien lui-même : il prépare un e-mail dans la messagerie du client, qui y joint ses photos.
+- privacy/kuku/ : confidentialité de l'app et des commandes (français, anglais, espagnol).
+- Traductions des pages KUKU dans assets/i18n-kuku.js (6 langues), chargé avant assets/i18n.js.
+- Les fichiers .kuku sont signés par NOON Tech ; l'app refuse un fichier modifié. Pour mettre à jour un personnage, le ré-emballer et le re-signer avec l'outil de signature, puis remplacer le fichier (et sa taille affichée sur la page).
