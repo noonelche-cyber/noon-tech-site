@@ -10,7 +10,7 @@
     ["See the current track, artist and artwork in a compact media bar.","Affiche le titre, l’artiste et la pochette dans un bandeau compact.","Consulta el título, el artista y la portada en una barra compacta."],
     ["Language apps","Language","Apps de idiomas"],
     ["Spanish, Hebrew and Yiddish.","Espagnol, hébreu et yiddish.","Español, hebreo y yidis."],
-    ["Tools for everyday life, naming and audio.","Des outils pour le quotidien, la création de noms et l’audio.","Herramientas para el día a día, la creación de nombres y el audio."],
+    ["Tools for everyday life, naming, audio and fun.","Des outils pour le quotidien, la création de noms, l’audio et le fun.","Herramientas para el día a día, la creación de nombres, el audio y el humor."],
     ["In development","En développement","En desarrollo"],
     ["Prototype","Prototype","Prototipo"],
     ["App Store","App Store","App Store"],
