@@ -72,5 +72,20 @@
     "store": null,
     "page": "apps/kardash/",
     "templates": "apps/kardash/templates/"
+  },
+  {
+    "id": "kuku",
+    "name": "KUKU",
+    "language": "Fun · Spanish insults",
+    "tag": "Characters that pop up and insult you.",
+    "description": "Cartoon characters jump over your apps and insult you in Spanish, with lip-sync. Order your own: you, your pet or a creature.",
+    "image": "kuku.png",
+    "store": null,
+    "includedLanguages": [
+      "en",
+      "fr",
+      "es"
+    ],
+    "languageScope": "interface en/fr, lines in Spanish"
   }
 ]
