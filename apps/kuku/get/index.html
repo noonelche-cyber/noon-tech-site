@@ -11,12 +11,19 @@
 <p class="muted">The file opens with KUKU, or import it in Characters. Only files signed by NOON Tech open in KUKU.</p>
 <p><a href="../#characters">← All characters</a></p>
 <script>
-(function(){var c={pelusa:["Pelusa","The sweet little bunny. Not that sweet.","exit_tongue"],yaya:["Yaya","The grandmother who says it all.","exit_tongue"],sancho:["Sancho","The squire, straight out of Don Quixote.","exit_tongue"],kloetje:["Kloetje","The Maine Coon diva: greedy, lazy and proud of it.","neutral"],david:["David","Bored stiff, cigar in hand, with a Mexican accent.","neutral"],bella:["Bella","The old amstaff who thinks only of food and naps.","neutral"],bouchon:["Bouchon","The grand old lady with very short, very silly jokes.","neutral"],moods:["Moods","The puppy terrorist: your cushions never stood a chance.","neutral"]}[new URLSearchParams(location.search).get("c")];
-if(!c)return;
-var SHOP="";   // address of the KUKU shop (server/kuku-shop in noon-kuku) once it is online
-var id=new URLSearchParams(location.search).get("session_id");
-if(SHOP){var q=new URLSearchParams(location.search).get("c");
+(function(){
+// the character is read once (URLSearchParams decodes it: ?c=%70elusa is pelusa) and checked against the list;
+// that same value names the image. Anything else (unknown, "constructor", missing) keeps the generic page.
+var P=new URLSearchParams(location.search),k=P.get("c"),C={pelusa:["Pelusa","The sweet little bunny. Not that sweet.","exit_tongue"],yaya:["Yaya","The grandmother who says it all.","exit_tongue"],sancho:["Sancho","The squire, straight out of Don Quixote.","exit_tongue"],kloetje:["Kloetje","The Maine Coon diva: greedy, lazy and proud of it.","neutral"],david:["David","Bored stiff, cigar in hand, with a Mexican accent.","neutral"],bella:["Bella","The old amstaff who thinks only of food and naps.","neutral"],bouchon:["Bouchon","The zumba queen: vain, grumpy and stubborn as a mule.","neutral"],moods:["Moods","The puppy terrorist: your cushions never stood a chance.","neutral"]};
+if(typeof k!=="string"||!Object.prototype.hasOwnProperty.call(C,k))return;
+var c=C[k];
+var SHOP="";   // address of the KUKU shop (server/kuku-shop in noon-kuku) once it is online: payment and download stay off until then
+var id=P.get("session_id");
+if(SHOP){
  if(id&&/^cs_[A-Za-z0-9_]+$/.test(id)){document.getElementById("buy").hidden=true;document.getElementById("paid").hidden=false;document.getElementById("dl").href=SHOP+"/download?session_id="+encodeURIComponent(id);}
- else{document.getElementById("buy").innerHTML='<form method="post" action="'+SHOP+'/checkout?c='+q+'"><button class="button" type="submit">Pay with Stripe</button></form>';}}document.getElementById("char-name").textContent=c[0];var i=document.getElementById("char-img");document.getElementById("char-tag").textContent=c[1];i.src="../../../assets/kuku/"+location.search.match(/c=(\w+)/)[1]+"_"+c[2]+".webp";i.alt=c[0];})();
+ else{document.getElementById("buy").innerHTML='<form method="post" action="'+SHOP+'/checkout?c='+encodeURIComponent(k)+'"><button class="button" type="submit">Pay with Stripe</button></form>';}}
+document.getElementById("char-name").textContent=c[0];document.getElementById("char-tag").textContent=c[1];
+var i=document.getElementById("char-img");i.src="../../../assets/kuku/"+k+"_"+c[2]+".webp";i.alt=c[0];
+})();
 </script>
-</main><footer><a class="brand small" href="../../../"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../../about/">About</a><a href="../../../contact/">Contact</a><a href="../../../privacy/">Privacy</a></nav></footer></div><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-7" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</main><footer><a class="brand small" href="../../../"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../../about/">About</a><a href="../../../contact/">Contact</a><a href="../../../privacy/">Privacy</a></nav></footer></div><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-8" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
