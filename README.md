@@ -52,8 +52,8 @@ La présentation distingue la version Android en test (0.2.0), le portage iOS en
 
 ## KUKU — décembre 2026
 
-- apps/kuku/ : présentation, les deux versions (KUKU avec Clara et Bruno, les profs ; KUKU vierge, sans personnage intégré) et les personnages à télécharger (apps/kuku/characters/*.kuku : Pelusa, Yaya, Sancho, Kloetje, David, Bella, Bouchon, Moods ; depuis décembre 2026 ils ne sont plus dans l’appli).
+- apps/kuku/ : présentation, les deux versions (KUKU avec Clara et Bruno, les profs, et Kuku le coucou ; KUKU vierge, sans personnage intégré) et les personnages à télécharger (Pelusa, Yaya, Sancho, Kloetje, David, Bella, Bouchon, Moods ; hors appli depuis décembre 2026). Le bouton « Obtenir » mène à apps/kuku/get/?c=<nom> : page de téléchargement qui passera par un paiement Stripe ; pour l’instant le paiement n’est pas ouvert et aucun fichier .kuku n’est publié sur le site.
 - apps/kuku/custom/ : personnage sur mesure (fonctionnement, prix, limites, formulaire). Le formulaire n'envoie rien lui-même : il prépare un e-mail dans la messagerie du client, qui y joint ses photos.
 - privacy/kuku/ : confidentialité de l'app et des commandes (français, anglais, espagnol).
 - Traductions des pages KUKU dans assets/i18n-kuku.js (6 langues), chargé avant assets/i18n.js.
-- Les fichiers .kuku sont signés par NOON Tech ; l'app refuse un fichier modifié. Pour mettre à jour un personnage, le ré-emballer et le re-signer avec l'outil de signature, puis remplacer le fichier (et sa taille affichée sur la page).
+- Les fichiers .kuku sont signés par NOON Tech ; l'app refuse un fichier modifié. Pour mettre à jour un personnage, le ré-emballer et le re-signer avec l'outil de signature, puis le servir après paiement (Stripe, à brancher sur apps/kuku/get/).
