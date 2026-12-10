@@ -52,7 +52,7 @@ La présentation distingue la version Android en test (0.2.0), le portage iOS en
 
 ## KUKU — décembre 2026
 
-- apps/kuku/ : présentation, les deux versions (KUKU avec Pelusa, Yaya et Sancho ; KUKU vierge, sans personnage intégré) et les personnages à télécharger (apps/kuku/characters/*.kuku).
+- apps/kuku/ : présentation, les deux versions (KUKU avec Clara et Bruno, les profs ; KUKU vierge, sans personnage intégré) et les personnages à télécharger (apps/kuku/characters/*.kuku : Pelusa, Yaya, Sancho, Kloetje, David, Bella, Bouchon, Moods ; depuis décembre 2026 ils ne sont plus dans l’appli).
 - apps/kuku/custom/ : personnage sur mesure (fonctionnement, prix, limites, formulaire). Le formulaire n'envoie rien lui-même : il prépare un e-mail dans la messagerie du client, qui y joint ses photos.
 - privacy/kuku/ : confidentialité de l'app et des commandes (français, anglais, espagnol).
 - Traductions des pages KUKU dans assets/i18n-kuku.js (6 langues), chargé avant assets/i18n.js.
