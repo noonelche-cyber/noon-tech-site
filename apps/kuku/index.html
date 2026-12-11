@@ -1,58 +1,97 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="KUKU: cartoon characters that pop up over your screen and insult you, in Spanish. Order your own custom character."><meta name="theme-color" content="#151617"><title>KUKU · NOON Tech</title><link rel="stylesheet" href="../../assets/style.css?v=espresiones-1"><link rel="icon" type="image/png" href="../../assets/noontech-logo.png?v=20260912"><link rel="apple-touch-icon" href="../../assets/noontech-logo.png?v=20260912">
 <style>
-.notice{border-left:3px solid #f07aa4;padding:8px 12px;background:#222424;border-radius:4px}
-.kuku-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:34px 0}
-.kuku-gallery figure{margin:0;background:#222424;border-radius:8px;padding:18px 12px 14px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.kuku-gallery img{width:100%;max-width:200px;height:200px;object-fit:contain}
-.kuku-gallery figcaption{font-size:14px;color:#c6c9c0;margin-top:10px}
-.kuku-gallery strong{display:block;color:#f4f4ef;font-size:17px}
+.notice{border-left:3px solid #f07aa4;padding:10px 14px;background:#222424;border-radius:6px}
 .article ul,.article ol{color:#c6c9c0;padding-left:22px;max-width:670px}
-.article li{margin:6px 0}
 .kuku{background:#f07aa4}
 .offer-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
 .offer-cards .card{color:#161917}.offer-cards .card ul{color:#161917;padding-left:20px}
 .offer-cards h3{font-size:30px;margin:0 0 10px}
 .offer-cards .card p{color:#161917;margin:0 0 10px}.complete{background:#b9f478}
-.downloads .tagline{display:block;min-height:3em}
-.downloads .button{display:block;margin:12px 0 0;font-size:14px;padding:12px 14px}
-@media(max-width:650px){.offer-cards{grid-template-columns:1fr}}
-@media(max-width:650px){.kuku-gallery{grid-template-columns:1fr 1fr}.kuku-gallery img{height:150px}}
-
-</style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../../#apps">Our apps <span aria-hidden="true">↗</span></a><a href="../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="article">
-<p class="eyebrow">NOON TECH</p><h1 translate="no">KUKU</h1>
+.article.kk-page{max-width:1100px}
+.kk-page .say{color:#17110f;max-width:190px;margin:0}
+.kk-page .kk-card .say{max-width:none}
+.article .kk-features{padding:0;max-width:none}
+/* hero */
+.kk-hero{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;margin:10px 0 40px;padding:44px 40px 0;border-radius:28px;overflow:hidden;
+ background:radial-gradient(circle at 85% 20%,#ffd36e 0,rgba(255,211,110,0) 40%),linear-gradient(135deg,#e8326b 0%,#f2617a 45%,#ff9a5a 100%);color:#1b0d12}
+.kk-hero .eyebrow{color:#3b0c1d;opacity:.8}
+.kk-hero h1{overflow-wrap:normal;font-size:clamp(64px,11vw,128px);line-height:.9;margin:6px 0 14px;color:#fff;text-shadow:0 6px 0 #a3163f;letter-spacing:-.02em}
+.kk-hero .lead{color:#2a0c16;font-weight:600;max-width:28ch}
+.kk-hero p{color:#3a1420}
+.kk-hero .kk-text{padding-bottom:40px}
+.kk-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.kk-cta .button{margin:0}
+.kk-cta .ghost{background:transparent;color:#1b0d12;border:2px solid #1b0d12}
+.kk-stage{position:relative;height:470px;align-self:end}
+.kk-stage figure{position:absolute;bottom:0;margin:0;width:46%}
+.kk-stage img{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 18px rgba(80,0,30,.35))}
+.kk-stage .p1{left:-2%;z-index:2;animation:kk-bob 3.2s ease-in-out infinite}
+.kk-stage .p2{left:30%;z-index:3;width:44%;animation:kk-bob 3.2s .5s ease-in-out infinite}
+.kk-stage .p3{right:-4%;z-index:1;animation:kk-bob 3.2s 1s ease-in-out infinite}
+.say{position:absolute;background:#fff;color:#17110f;font-weight:700;font-size:14px;line-height:1.25;padding:9px 12px;border-radius:16px;box-shadow:0 4px 0 rgba(0,0,0,.18);max-width:190px;z-index:5}
+.say::after{content:"";position:absolute;bottom:-9px;left:22px;border:10px solid transparent;border-top-color:#fff;border-bottom:0}
+.kk-stage .say{opacity:0;transform:scale(.6);transform-origin:20% 100%;animation:kk-pop 9s infinite}
+.kk-stage .s1{left:2%;top:4%}.kk-stage .s2{left:34%;top:20%;animation-delay:3s}.kk-stage .s3{right:2%;top:2%;animation-delay:6s}
+@keyframes kk-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes kk-pop{0%{opacity:0;transform:scale(.6)}4%{opacity:1;transform:scale(1.08)}7%,30%{opacity:1;transform:scale(1)}34%,100%{opacity:0;transform:scale(.9)}}
+/* features */
+.kk-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 40px;padding:0;list-style:none;max-width:none}
+.kk-features li{background:#222424;border-radius:16px;padding:18px 18px 18px 64px;position:relative;margin:0;color:#dcded6;min-height:72px}
+.kk-features li::before{content:attr(data-i);position:absolute;left:16px;top:16px;font-size:30px;line-height:1}
+/* characters */
+.kk-chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:26px 0 22px}
+.kk-card{margin:0;border-radius:20px;overflow:hidden;background:#222424;display:flex;flex-direction:column;transition:transform .2s}
+.kk-card:hover{transform:translateY(-4px) rotate(-.6deg)}
+.kk-card .pic{position:relative;background:var(--c);padding:64px 10px 0;height:260px;display:flex;align-items:flex-end;justify-content:center}
+.kk-card .pic img{height:200px;width:auto;max-width:100%;object-fit:contain;transition:transform .25s}
+.kk-card:hover .pic img{transform:scale(1.06) translateY(-4px)}
+.kk-card .say{top:12px;left:12px;right:12px;max-width:none;font-size:13px}
+.kk-card .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.kk-card strong{font-size:20px;color:#f4f4ef}
+.kk-card .tagline{color:#c6c9c0;font-size:14px;margin:4px 0 14px;flex:1}
+.kk-card .button{margin:0;text-align:center;padding:12px 14px;font-size:15px}
+@media(max-width:900px){.kk-chars{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-features{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.kk-hero{grid-template-columns:1fr;padding:30px 22px 0}.kk-hero .kk-text{padding-bottom:0}.kk-stage{height:300px}}
+@media(max-width:650px){.offer-cards{grid-template-columns:1fr}.kk-features{grid-template-columns:1fr}}
+@media(max-width:480px){.kk-chars{gap:10px}.kk-card .pic{height:220px;padding-top:70px}.kk-card .pic img{height:150px}.kk-card .say{font-size:12px;left:8px;right:8px}}
+@media(prefers-reduced-motion:reduce){.kk-stage figure,.kk-stage .say{animation:none}.kk-stage .say{opacity:1;transform:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../../#apps">Our apps <span aria-hidden="true">↗</span></a><a href="../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="article kk-page">
+<section class="kk-hero"><div class="kk-text"><p class="eyebrow">NOON TECH</p><h1 translate="no">KUKU</h1>
 <p class="lead">Cartoon characters that pop up over your screen and insult you, in Spanish.</p>
 <p>A notification arrives, and Pelusa, Yaya or Sancho jumps over your apps to shout a line at you, with lip-sync, a tantrum and a rude face before leaving. Record the scene and share it as a video.</p>
-<div class="kuku-gallery">
-<figure><img src="../../assets/kuku/pelusa_win_bolt.webp" alt="Pelusa" width="420" height="420"><figcaption><strong translate="no">Pelusa</strong>The sweet little bunny. Not that sweet.</figcaption></figure>
-<figure><img src="../../assets/kuku/yaya_win_bolt.webp" alt="Yaya" width="420" height="420"><figcaption><strong translate="no">Yaya</strong>The grandmother who says it all.</figcaption></figure>
-<figure><img src="../../assets/kuku/sancho_win_bolt.webp" alt="Sancho" width="420" height="420"><figcaption><strong translate="no">Sancho</strong>The squire, straight out of Don Quixote.</figcaption></figure>
-</div>
+<div class="kk-cta"><a class="button" href="#characters">See the characters</a><a class="button ghost" href="custom/">Order a custom character ↗</a></div></div>
+<div class="kk-stage" aria-hidden="true">
+<p class="say s1" translate="no">Eres tan dulce… como un yogur caducado.</p><p class="say s2" translate="no">Vete a freír espárragos, pesado.</p><p class="say s3" translate="no">¡Menudo zoquete! Mi burro piensa más que tú.</p>
+<figure class="p1"><img src="../../assets/kuku/pelusa_win_bolt.webp" alt="" width="420" height="420"></figure>
+<figure class="p2"><img src="../../assets/kuku/yaya_win_bolt.webp" alt="" width="420" height="420"></figure>
+<figure class="p3"><img src="../../assets/kuku/sancho_win_bolt.webp" alt="" width="420" height="420"></figure>
+</div></section>
 <h2>Two versions</h2>
 <div class="offer-cards">
 <article class="card kuku"><div class="card-top"><img class="app-icon" src="../../assets/kuku.png" alt="" width="64" height="64"></div><h3 translate="no">KUKU</h3><p>Clara and Bruno, the teachers, and Kuku the cuckoo are built in. You can add your own characters too.</p><span class="availability">Coming soon</span></article>
 <article class="card complete"><div class="card-top"><img class="app-icon" src="../../assets/kuku.png" alt="" width="64" height="64"></div><h3>KUKU Blank</h3><p>No built-in characters: only the ones you add. Your own, or the ones below.</p><span class="availability">Coming soon</span></article>
 </div>
 <h2>What it does</h2>
-<ul>
-<li>Characters appear on top of any app, when a notification arrives or when you tap the floating button.</li>
-<li>Lines in Spanish from Spain or Mexico, with the translation under the bubble.</li>
-<li>Five levels of rudeness, from teasing to very crude.</li>
-<li>Duels: two characters insult each other.</li>
-<li>Record the scene and share it as a video, or send the WhatsApp stickers.</li>
-<li>No account, no ads, no Internet connection.</li>
+<ul class="kk-features">
+<li data-i="📲">Characters appear on top of any app, when a notification arrives or when you tap the floating button.</li>
+<li data-i="🇪🇸">Lines in Spanish from Spain or Mexico, with the translation under the bubble.</li>
+<li data-i="🌶️">Five levels of rudeness, from teasing to very crude.</li>
+<li data-i="🥊">Duels: two characters insult each other.</li>
+<li data-i="🎬">Record the scene and share it as a video, or send the WhatsApp stickers.</li>
+<li data-i="🔒">No account, no ads, no Internet connection.</li>
 </ul>
 <h2 id="characters">Characters to download</h2>
 <p>They are not built into KUKU: pick the ones you like. Secure card payment with Stripe, then download the file and open it with KUKU, or import it in Characters.</p>
-<div class="kuku-gallery downloads">
-<figure><img src="../../assets/kuku/pelusa_exit_tongue.webp" alt="Pelusa" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Pelusa</strong><span class="tagline">The sweet little bunny. Not that sweet.</span><a class="button" href="get/?c=pelusa">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/yaya_exit_tongue.webp" alt="Yaya" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Yaya</strong><span class="tagline">The grandmother who says it all.</span><a class="button" href="get/?c=yaya">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/sancho_exit_tongue.webp" alt="Sancho" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Sancho</strong><span class="tagline">The squire, straight out of Don Quixote.</span><a class="button" href="get/?c=sancho">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/kloetje_neutral.webp" alt="Kloetje" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Kloetje</strong><span class="tagline">The Maine Coon diva: greedy, lazy and proud of it.</span><a class="button" href="get/?c=kloetje">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/david_neutral.webp" alt="David" width="420" height="420" loading="lazy"><figcaption><strong translate="no">David</strong><span class="tagline">Bored stiff, cigar in hand, with a Mexican accent.</span><a class="button" href="get/?c=david">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/bella_neutral.webp" alt="Bella" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Bella</strong><span class="tagline">The old amstaff who thinks only of food and naps.</span><a class="button" href="get/?c=bella">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/bouchon_neutral.webp" alt="Bouchon" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Bouchon</strong><span class="tagline">The grand old lady with very short, very silly jokes.</span><a class="button" href="get/?c=bouchon">Get</a></figcaption></figure>
-<figure><img src="../../assets/kuku/moods_neutral.webp" alt="Moods" width="420" height="420" loading="lazy"><figcaption><strong translate="no">Moods</strong><span class="tagline">The puppy terrorist: your cushions never stood a chance.</span><a class="button" href="get/?c=moods">Get</a></figcaption></figure>
+<div class="kk-chars">
+<figure class="kk-card" style="--c:#ffd6e4"><div class="pic"><p class="say" translate="no">¡Hola, solecito! Tienes cara de lunes.</p><img src="../../assets/kuku/pelusa_exit_tongue.webp" alt="Pelusa" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Pelusa</strong><span class="tagline">The sweet little bunny. Not that sweet.</span><a class="button" href="get/?c=pelusa">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#cfe3ff"><div class="pic"><p class="say" translate="no">Me importa un pimiento lo que digas.</p><img src="../../assets/kuku/yaya_exit_tongue.webp" alt="Yaya" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Yaya</strong><span class="tagline">The grandmother who says it all.</span><a class="button" href="get/?c=yaya">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#f5dcb0"><div class="pic"><p class="say" translate="no">Con esa cara, ni Dulcinea te miraría.</p><img src="../../assets/kuku/sancho_exit_tongue.webp" alt="Sancho" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Sancho</strong><span class="tagline">The squire, straight out of Don Quixote.</span><a class="button" href="get/?c=sancho">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#ffe7c2"><div class="pic"><p class="say" translate="no">No me toques, que me despeinas.</p><img src="../../assets/kuku/kloetje_neutral.webp" alt="Kloetje" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Kloetje</strong><span class="tagline">The Maine Coon diva: greedy, lazy and proud of it.</span><a class="button" href="get/?c=kloetje">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#d9e8c8"><div class="pic"><p class="say" translate="no">Me vale gorro. Yo estoy con mi jazz.</p><img src="../../assets/kuku/david_neutral.webp" alt="David" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">David</strong><span class="tagline">Bored stiff, cigar in hand, with a Mexican accent.</span><a class="button" href="get/?c=david">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#f3d2c0"><div class="pic"><p class="say" translate="no">Huele a jamón. No me mientas, huele a jamón.</p><img src="../../assets/kuku/bella_neutral.webp" alt="Bella" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Bella</strong><span class="tagline">The old amstaff who thinks only of food and naps.</span><a class="button" href="get/?c=bella">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#ffc9ec"><div class="pic"><p class="say" translate="no">¡Ni harta de vino me pongo yo eso!</p><img src="../../assets/kuku/bouchon_neutral.webp" alt="Bouchon" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Bouchon</strong><span class="tagline">The zumba queen: vain, grumpy and stubborn as a mule.</span><a class="button" href="get/?c=bouchon">Get</a></figcaption></figure>
+<figure class="kk-card" style="--c:#d8f2a8"><div class="pic"><p class="say" translate="no">Tu bocadillo estaba solito. Lo he adoptado.</p><img src="../../assets/kuku/moods_neutral.webp" alt="Moods" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Moods</strong><span class="tagline">The puppy terrorist: your cushions never stood a chance.</span><a class="button" href="get/?c=moods">Get</a></figcaption></figure>
 </div>
 <p class="notice">Each character you buy is made out to you: your name shows under it in KUKU. Please do not share the file.</p>
 <p class="muted">Only files signed by NOON Tech open in KUKU: a modified file is refused.</p>
@@ -63,4 +102,4 @@
 <p class="muted">For adults: crude language. Not intended for under-18s.</p>
 <div class="store" data-store="kuku"><span class="button disabled" aria-disabled="true">Coming soon</span><p>The download link will appear here when available.</p></div>
 <p><a href="../../privacy/kuku/">Privacy information</a> · <a href="../../contact/">Contact &amp; support</a></p><script src="../../assets/store.js" defer></script>
-</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-7" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-9" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
