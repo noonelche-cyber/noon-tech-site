@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="KUKU: cartoon characters that pop up over your screen and insult you, in your language. Order your own custom character."><meta name="theme-color" content="#151617"><title>KUKU · NOON Tech</title><link rel="stylesheet" href="../../assets/style.css?v=espresiones-1"><link rel="icon" type="image/png" href="../../assets/noontech-logo.png?v=20260912"><link rel="apple-touch-icon" href="../../assets/noontech-logo.png?v=20260912">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="KUKU: cartoon characters that pop up over your screen to teach you the real language, with cheek. Order your own custom character."><meta name="theme-color" content="#151617"><title>KUKU · NOON Tech</title><link rel="stylesheet" href="../../assets/style.css?v=espresiones-1"><link rel="icon" type="image/png" href="../../assets/noontech-logo.png?v=20260912"><link rel="apple-touch-icon" href="../../assets/noontech-logo.png?v=20260912">
 <style>
 .notice{border-left:3px solid #f07aa4;padding:10px 14px;background:#222424;border-radius:6px}
 .article ul,.article ol{color:#c6c9c0;padding-left:22px;max-width:670px}
@@ -57,6 +57,9 @@
 .kk-card strong{font-size:20px;color:#f4f4ef}
 .kk-card .tagline{color:#c6c9c0;font-size:14px;margin:4px 0 14px;flex:1}
 .kk-card .button{margin:0;text-align:center;padding:12px 14px;font-size:15px}
+.kk-card .kk-in{background:#b9f478;color:#161917;cursor:default}
+.kk-teachers{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.kk-teachers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.kk-chars{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-features{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.kk-hero{grid-template-columns:1fr;padding:30px 22px 0}.kk-hero .kk-text{padding-bottom:0}.kk-stage{height:300px}}
 @media(max-width:650px){.offer-cards{grid-template-columns:1fr}.kk-features{grid-template-columns:1fr}}
@@ -64,9 +67,9 @@
 @media(prefers-reduced-motion:reduce){.kk-stage figure,.kk-stage .say{animation:none}.kk-stage .say{opacity:1;transform:none}}
 </style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../../#apps">Our apps <span aria-hidden="true">↗</span></a><a href="../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="article kk-page">
 <section class="kk-hero"><div class="kk-text"><p class="eyebrow">NOON TECH</p><h1 translate="no">KUKU</h1>
-<p class="lead">Cartoon characters that pop up over your screen and insult you, in your language.</p>
-<p>A notification arrives, and Pelusa, Yaya or Sancho jumps over your apps to shout a line at you, with lip-sync, a tantrum and a rude face before leaving. Record the scene and share it as a video.</p>
-<div class="kk-cta"><a class="button" href="#characters">See the characters</a><a class="button ghost" href="custom/">Order a custom character ↗</a></div></div>
+<p class="lead">Cartoon characters that pop up over your screen to teach you the real language, with cheek.</p>
+<p>A notification arrives, and Clara, Bruno or Pelusa jumps over your apps with an idiom, a slang word or a well-aimed insult, lip-synced, with the translation under the bubble. You laugh, and it sticks. Record the scene and share it as a video.</p>
+<div class="kk-cta"><a class="button" href="#teachers">The teachers</a><a class="button" href="#characters">See the characters</a><a class="button ghost" href="../../language/">See the dictionaries ↗</a><a class="button ghost" href="custom/">Order a custom character ↗</a></div></div>
 <div class="kk-stage" aria-hidden="true">
 <p class="say s1" translate="no">Eres tan dulce… como un yogur caducado.</p><p class="say s2" translate="no">Vete a freír espárragos, pesado.</p><p class="say s3" translate="no">¡Menudo zoquete! Mi burro piensa más que tú.</p>
 <figure class="p1"><img src="../../assets/kuku/pelusa_win_bolt.webp" alt="" width="420" height="420"></figure>
@@ -84,20 +87,27 @@
 </ul></section>
 <h2>Two versions</h2>
 <div class="offer-cards">
-<article class="card kuku"><div class="card-top"><img class="app-icon" src="../../assets/kuku.png" alt="" width="64" height="64"></div><h3 translate="no">KUKU</h3><p>Clara and Bruno, the teachers, and Kuku the cuckoo are built in. You can add your own characters too.</p><span class="availability">Coming soon</span></article>
+<article class="card kuku"><div class="card-top"><img class="app-icon" src="../../assets/kuku.png" alt="" width="64" height="64"></div><h3 translate="no">KUKU</h3><p>Free: two teachers, Clara and Bruno, and one character, Kuku the cuckoo. 10 languages available. You can add your own characters too.</p><span class="availability">Coming soon</span></article>
 <article class="card complete"><div class="card-top"><img class="app-icon" src="../../assets/kuku.png" alt="" width="64" height="64"></div><h3>KUKU Blank</h3><p>No built-in characters: only the ones you add. Your own, or the ones below.</p><span class="availability">Coming soon</span></article>
 </div>
 <h2>What it does</h2>
 <ul class="kk-features">
 <li data-i="📲">Characters appear on top of any app: when a notification arrives, when you tap the floating button, at the times you schedule, or from a home-screen widget.</li>
-<li data-i="🌍">Lines in French, English, Spanish and Hebrew to start with, more languages to follow, with the translation under the bubble.</li>
+<li data-i="🌍">10 languages: English, Spanish, French, German, Italian, Dutch, Portuguese (Portugal and Brazil), Hebrew and Yiddish, with the translation under the bubble.</li>
 <li data-i="🌶️">Five levels of rudeness, from teasing to very crude.</li>
 <li data-i="🥊">Duels: two characters insult each other.</li>
 <li data-i="🎬">Record the scene and share it as a video, or send the WhatsApp stickers.</li>
 <li data-i="🔒">No account, no ads, no Internet connection.</li>
 </ul>
-<h2 id="characters">Characters to download</h2>
-<p>They are not built into KUKU: pick the ones you like. Secure card payment with Stripe, then download the file and open it with KUKU, or import it in Characters.</p>
+<h2 id="teachers">The teachers</h2>
+<p>They teach: lessons, quizzes, reviews and the word of the day, right over your apps. Clara and Bruno are built into KUKU.</p>
+<div class="kk-chars kk-teachers">
+<figure class="kk-card" style="--c:#ffe3c9"><div class="pic"><p class="say" translate="no">«Meter la pata»: equivocarse. Tú la metes mucho, cariño.</p><img src="../../assets/kuku/clara_neutral.webp" alt="Clara" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Clara</strong><span class="tagline">Patient, warm, deadpan.</span><span class="button kk-in">Included</span></figcaption></figure>
+<figure class="kk-card" style="--c:#d6e6f5"><div class="pic"><p class="say" translate="no">«Cuatro gatos»: muy poca gente. Como en mis clases.</p><img src="../../assets/kuku/bruno_neutral.webp" alt="Bruno" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Bruno</strong><span class="tagline">Fired from maths, punished: language teacher.</span><span class="button kk-in">Included</span></figcaption></figure>
+<figure class="kk-card" style="--c:#e6dcef"><div class="pic"><img src="../../assets/kuku/ferula_neutral.webp" alt="Madame Férula" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Madame Férula</strong><span class="tagline">The punishment version. 18+</span><span class="button disabled" aria-disabled="true">Coming soon</span></figcaption></figure>
+</div>
+<h2 id="characters">POP! characters to download</h2>
+<p>They pop up over your apps with a line, a gag and a rude face: no lessons, just the real language. They are not built into KUKU: pick the ones you like. Secure card payment with Stripe, then download the file and open it with KUKU, or import it in Characters.</p>
 <div class="kk-chars">
 <figure class="kk-card" style="--c:#ffd6e4"><div class="pic"><p class="say" translate="no">¡Hola, solecito! Tienes cara de lunes.</p><img src="../../assets/kuku/pelusa_exit_tongue.webp" alt="Pelusa" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Pelusa</strong><span class="tagline">The sweet little bunny. Not that sweet.</span><a class="button" href="get/?c=pelusa">Get</a></figcaption></figure>
 <figure class="kk-card" style="--c:#cfe3ff"><div class="pic"><p class="say" translate="no">Me importa un pimiento lo que digas.</p><img src="../../assets/kuku/yaya_exit_tongue.webp" alt="Yaya" width="420" height="420" loading="lazy"></div><figcaption class="body"><strong translate="no">Yaya</strong><span class="tagline">The grandmother who says it all.</span><a class="button" href="get/?c=yaya">Get</a></figcaption></figure>
@@ -113,8 +123,8 @@
 <h2>Your own character</h2>
 <p>Your face, your pet or a creature you invent, insulting your friends in the language you choose.</p>
 <a class="button" href="custom/">Order a custom character ↗</a>
-<section class="app-languages"><h2>Interface: English &amp; French</h2><p>Lines in French, English, Spanish and Hebrew to start with, then more languages. Custom characters: in the language of your choice.</p></section>
+<section class="app-languages"><h2>Interface: English &amp; French</h2><p>Lines in 10 languages: English, Spanish, French, German, Italian, Dutch, Portuguese (Portugal and Brazil), Hebrew and Yiddish. Custom characters: in the language of your choice.</p></section>
 <p class="muted">For adults: crude language. Not intended for under-18s.</p>
 <div class="store" data-store="kuku"><span class="button disabled" aria-disabled="true">Coming soon</span><p>The download link will appear here when available.</p></div>
 <p><a href="../../privacy/kuku/">Privacy information</a> · <a href="../../contact/">Contact &amp; support</a></p><script src="../../assets/store.js" defer></script>
-</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-12" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-13" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
