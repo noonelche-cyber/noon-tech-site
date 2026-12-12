@@ -92,3 +92,10 @@ header{flex-wrap:wrap;padding:22px 0}.language-picker{display:flex;align-items:c
 .apps-links{display:flex;gap:22px;flex-wrap:wrap;margin:12px 0 0}
 .apps-links a{font-size:14px}
 @media(max-width:650px){.app-slide{flex-basis:78%}.apps-nav{display:none}}
+
+/* real screenshots inside the phone screen */
+.app-screen{aspect-ratio:9/16}
+.app-screen.has-shot{background:#161917;padding:6px}
+.app-screen.has-shot:before{z-index:1}
+.app-screen.has-shot img:first-child{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:11px;box-shadow:none;background:none}
+.app-screen .app-badge{position:absolute;right:14px;bottom:14px;width:48px;height:48px;border-radius:12px;box-shadow:0 6px 14px rgba(0,0,0,.35)}
