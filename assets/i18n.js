@@ -1,5 +1,17 @@
 (() => {
   const rows = [
+    ["NEW · KUKU FOR ANDROID", "NOUVEAU · KUKU SUR ANDROID", "NUEVO · KUKU PARA ANDROID"],
+    ["Characters that pop up on your phone.", "Des personnages qui débarquent sur ton téléphone.", "Personajes que aparecen en tu móvil."],
+    ["They talk, they tease, they teach you the words nobody teaches at school.", "Ils parlent, ils te charrient, et ils t’apprennent ce qu’on ne t’apprend pas à l’école.", "Hablan, te vacilan y te enseñan lo que no te enseñan en el cole."],
+    ["Real voices, real expressions", "De vraies voix, de vraies expressions", "Voces reales, expresiones reales"],
+    ["Quick lessons and a word of the day", "Des leçons express et un mot du jour", "Lecciones rápidas y una palabra del día"],
+    ["A home screen widget", "Un widget sur l’écran d’accueil", "Un widget en la pantalla de inicio"],
+    ["Share the scene as a video", "La scène à partager en vidéo", "Comparte la escena en vídeo"],
+    ["Meet KUKU", "Découvrir KUKU", "Conoce a KUKU"],
+    ["Learn it the way it’s spoken", "Apprends-la comme on la parle", "Apréndelo como se habla"],
+    ["Available now", "Disponible", "Disponible"],
+    ["Coming next", "Bientôt", "Próximamente"],
+    ["Spanish, French, English, Hebrew and Yiddish.", "Espagnol, français, anglais, hébreu et yiddish.", "Español, francés, inglés, hebreo y yidis."],
     ["Follow NooNTech","Suivre NooNTech","Sigue a NooNTech"],
     ["Spoken Hebrew, with expressions, pronunciation, cultural notes and games.","L’hébreu parlé, avec des expressions, leur prononciation, des repères culturels et des jeux.","Hebreo hablado, con expresiones, pronunciación, notas culturales y juegos."],
     ["Explore expressive Yiddish words, their meanings and pronunciation.","Découvre le vocabulaire expressif du yiddish, ses nuances et sa prononciation.","Descubre palabras expresivas del yidis, sus matices y su pronunciación."],
