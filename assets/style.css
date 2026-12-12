@@ -104,3 +104,6 @@ header{flex-wrap:wrap;padding:22px 0}.language-picker{display:flex;align-items:c
 .app-slide{min-width:0;max-width:clamp(230px,26vw,290px)}
 .app-meta{flex-wrap:wrap;row-gap:6px}
 @media(max-width:650px){.app-slide{max-width:78%}}
+
+/* KUKU demo with sound */
+.kuku-demo{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px}.kuku-phone{width:min(100%,260px);aspect-ratio:9/16;background:#161917;border-radius:30px;padding:8px;box-shadow:0 22px 40px rgba(0,0,0,.25);position:relative;transform:rotate(2deg)}.kuku-phone:before{content:"";position:absolute;top:14px;left:50%;width:54px;height:6px;border-radius:6px;background:#161917;transform:translateX(-50%);z-index:1}.kuku-phone video{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:23px;display:block;background:#d9d9d9}.kuku-sound{font:inherit;font-weight:700;font-size:15px;border:3px solid #161917;background:#fff;color:#161917;border-radius:999px;padding:10px 20px;cursor:pointer}.kuku-sound:hover{background:#f4efe7}.kuku-sound.is-on{background:#e8326b;border-color:#e8326b;color:#fff}.kuku-sound .on{display:none}.kuku-sound.is-on .on{display:inline}.kuku-sound.is-on .off{display:none}.kuku-demo .kuku-bubble{top:6%;left:auto;right:calc(50% + 100px)}@media (max-width:640px){.kuku-phone{width:min(78%,240px)}.kuku-demo .kuku-bubble{right:auto;left:0}}

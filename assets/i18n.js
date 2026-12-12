@@ -8,6 +8,8 @@
     ["NEW · KUKU FOR ANDROID", "NOUVEAU · KUKU SUR ANDROID", "NUEVO · KUKU PARA ANDROID"],
     ["Characters that pop up on your phone.", "Des personnages qui débarquent sur ton téléphone.", "Personajes que aparecen en tu móvil."],
     ["They talk, they tease, they teach you the words nobody teaches at school.", "Ils parlent, ils te charrient, et ils t’apprennent ce qu’on ne t’apprend pas à l’école.", "Hablan, te vacilan y te enseñan lo que no te enseñan en el cole."],
+    ["Turn the sound on", "Activer le son", "Activar el sonido"],
+    ["Mute", "Couper le son", "Silenciar"],
     ["Real voices, real expressions", "De vraies voix, de vraies expressions", "Voces reales, expresiones reales"],
     ["Quick lessons and a word of the day", "Des leçons express et un mot du jour", "Lecciones rápidas y una palabra del día"],
     ["A home screen widget", "Un widget sur l’écran d’accueil", "Un widget en la pantalla de inicio"],
