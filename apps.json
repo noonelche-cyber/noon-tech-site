@@ -54,7 +54,9 @@
     ],
     "languageScope": "Spanish with 6 translation languages",
     "category": "language",
-    "status": "In development"
+    "stores": {
+      "apple": "https://apps.apple.com/app/id6822248807"
+    }
   },
   {
     "id": "trampa",
