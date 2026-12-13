@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noontech.noonselection.com/sitemap.xml
