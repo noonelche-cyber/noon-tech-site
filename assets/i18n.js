@@ -1,6 +1,7 @@
 (() => {
   const rows = [
     ["Available", "Disponible", "Disponible"],
+    ["Spanish expressions explained", "Expressions espagnoles expliquées", "Expresiones españolas explicadas"],
     ["All language apps", "Toutes les apps de langue", "Todas las apps de idiomas"],
     ["All cool apps", "Toutes les cool apps", "Todas las cool apps"],
     ["Previous", "Précédent", "Anterior"],
