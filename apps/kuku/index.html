@@ -57,7 +57,9 @@
 .kk-card strong{font-size:20px;color:#f4f4ef}
 .kk-card .tagline{color:#c6c9c0;font-size:14px;margin:4px 0 14px;flex:1}
 .kk-card .button{margin:0;text-align:center;padding:12px 14px;font-size:15px}
-.kk-card .kk-in{background:#b9f478;color:#161917;cursor:default}
+.kk-card .kk-in{background:transparent;color:#b9f478;box-shadow:inset 0 0 0 2px #b9f478;cursor:default}
+.kk-card .kk-in::before{content:"✓ "}
+.kk-card .button.disabled{background:transparent;color:#a9ada2;box-shadow:none;border:2px dashed #6c7066;cursor:default}
 .kk-teachers{grid-template-columns:repeat(3,minmax(0,1fr))}
 .article .kk-dicos{padding:0;max-width:none}
 .kk-dicos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:20px 0 40px;max-width:none}
