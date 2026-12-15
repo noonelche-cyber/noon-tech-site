@@ -33,7 +33,8 @@ export default {
     if (!EMAIL.test(email) || email.length > 254) return json(req, 400, { ok: false, error: 'bad_email' });
     if (b.consent !== true) return json(req, 400, { ok: false, error: 'no_consent' });
     const key = 'sub:' + email.toLowerCase();
-    if (await env.SUBS.get(key)) return json(req, 200, { ok: true, already: true });
+    const old = await env.SUBS.get(key, 'json');
+    if (old && old.brevo !== 'error') return json(req, 200, { ok: true, already: true });
     const rec = {
       email,
       lang: LANGS.includes(b.lang) ? b.lang : 'en',
@@ -42,7 +43,30 @@ export default {
       at: new Date().toISOString(),
       country: req.cf?.country || '',
     };
+    rec.brevo = await brevo(env, rec);
     await env.SUBS.put(key, JSON.stringify(rec));
-    return json(req, 200, { ok: true });
+    return json(req, 200, { ok: true, confirm: rec.brevo === 'doi_sent' });
   },
 };
+
+// Brevo double opt-in: Brevo emails a confirmation link; the contact joins the list only after the click.
+// Needs the Worker secret BREVO_API_KEY and the vars BREVO_LIST_ID and BREVO_DOI_TEMPLATE_ID; otherwise KV only.
+async function brevo(env, rec) {
+  if (!env.BREVO_API_KEY || !env.BREVO_LIST_ID || !env.BREVO_DOI_TEMPLATE_ID) return 'off';
+  try {
+    const r = await fetch('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
+      method: 'POST',
+      headers: { 'api-key': env.BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        email: rec.email,
+        includeListIds: [Number(env.BREVO_LIST_ID)],
+        templateId: Number(env.BREVO_DOI_TEMPLATE_ID),
+        redirectionUrl: `https://noontech.noonselection.com/newsletter/?lang=${rec.lang}`,
+        attributes: { LANG: rec.lang, SOURCE: rec.source },
+      }),
+    });
+    return r.ok ? 'doi_sent' : 'error';
+  } catch {
+    return 'error';
+  }
+}
