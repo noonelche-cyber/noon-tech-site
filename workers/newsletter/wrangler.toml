@@ -1,0 +1,6 @@
+name = "noon-newsletter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+# KV namespace "noon-newsletter": one key per address (sub:<email>), JSON {email, lang, source, consent, at, country}
+kv_namespaces = [{ binding = "SUBS", id = "3c25a15d834749d3a946eb99bc8d81b1" }]
