@@ -46,13 +46,13 @@
 <p><a id="all" href="../bienvenue/">← Everything in KUKU</a></p>
 <div class="wl-back" id="back" hidden><a class="button" id="back-link" href="#">Continue in KUKU</a></div>
 </main><footer><a class="brand small" href="../../../"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../../about/">About</a><a href="../../../contact/">Contact</a><a href="../../../privacy/">Privacy</a></nav></footer></div>
-<script src="../bienvenue/kuku-page.js?v=2"></script>
+<script src="../bienvenue/kuku-page.js?v=3"></script>
 <script>
 (function(){
 var K=window.KUKU_PAGE,tr=K.tr,el=K.el,d=K.param("d");
 if(typeof d!=="string"||!/^[a-z]+$/.test(d))d="";
 var sid=K.param("session_id");if(typeof sid!=="string"||!/^cs_[A-Za-z0-9_]+$/.test(sid))sid="";
-var cancelled=K.param("cancelled")==="1",item=null;
+var cancelled=K.param("cancelled")==="1",item=null,have=false;
 function render(){
  if(!item)return;
  document.getElementById("name").textContent=item.name;
@@ -66,7 +66,8 @@ function render(){
  f.appendChild(el("li",null,"✓ "+tr("Your favourites and your progress stay when you move to the full dictionary")));
  var a=document.getElementById("act");a.replaceChildren();
  if(sid&&K.shop){var g=el("a","button",tr("Download the full dictionary"));g.href=K.shop+"/download?session_id="+encodeURIComponent(sid);g.setAttribute("download","");a.appendChild(g);}
- var fr=el("a","button"+(sid?" ghost":""),tr("Download {n} free entries").replace("{n}",item.free.entries));fr.href="../bienvenue/"+item.free.file;fr.setAttribute("download","");a.appendChild(fr);
+ if(have){var fr=el("a","button"+(sid?" ghost":""),tr("Download {n} free entries").replace("{n}",item.free.entries));fr.href="../bienvenue/"+item.free.file;fr.setAttribute("download","");a.appendChild(fr);}
+ else{var y=el("span","button disabled",tr("Free preview coming soon"));y.setAttribute("aria-disabled","true");a.appendChild(y);}
  if(!sid){
   if(K.shop&&item.full==="paid"){var form=el("form");form.method="post";form.action=K.shop+"/checkout?d="+d+"&"+K.keep();
    var b=el("button","button ghost",tr("Buy the full dictionary"));b.type="submit";form.appendChild(b);a.appendChild(form);}
@@ -79,7 +80,9 @@ K.ready(fetch("../bienvenue/catalogue.json",{cache:"no-cache"}).then(function(r)
  // a dictionary above the child's age is not offered here either
  if(item&&K.age!=null&&(item.age||0)>K.age)item=null;
  if(!item){document.getElementById("state").replaceChildren(el("p","notice cancel",tr("This dictionary is not in the catalogue.")));return;}
- render();K.onLang(render);
+ if(!/^packs\/[a-zA-Z0-9.-]+\.kuku$/.test(item.free.file||""))return render(),K.onLang(render);
+ var u="../bienvenue/"+item.free.file;
+ return K.files([u]).then(function(h){have=!!h[u];render();K.onLang(render);});
 });
 })();
-</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-21" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-22" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>

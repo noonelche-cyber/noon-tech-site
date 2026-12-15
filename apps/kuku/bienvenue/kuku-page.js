@@ -22,9 +22,14 @@ function explored(code){return explore.some(function(e){return e===code||e.split
 function backBar(){
  var b=document.getElementById("back");if(!b||!pkg||!/Android/i.test(navigator.userAgent))return;
  document.getElementById("back-link").href="intent://open#Intent;scheme=kuku;package="+pkg+";end";b.hidden=false;}
+// a free file is offered only once it is on the site: until then its preview reads "coming soon"
+function files(paths){var o={};return Promise.all(paths.map(function(u){
+ return fetch(u,{method:"HEAD",cache:"no-cache"}).then(function(r){if(r.ok)o[u]=true}).catch(function(){})})).then(function(){return o});}
 var loaded=new Promise(function(r){document.readyState==="complete"?r():window.addEventListener("load",r)});
 window.KUKU_PAGE={tr:tr,el:el,langName:langName,keep:keep,explored:explored,age:age==null?null:+age,pkg:pkg,param:function(k){return P.get(k)},
  ready:function(p){return Promise.all([p,loaded]).then(function(v){return v[0]})},
+ // the free files that are really on this site (signed files are added apart from the page): {path: true}
+ files:files,
  onLang:function(f){sel().addEventListener("change",f)},
  // the shop: the protected acceptance site serves it itself (Stripe test mode); elsewhere, not open yet
  shop:location.hostname==="kuku-recette.noontech-hola.workers.dev"?location.origin:""};

@@ -39,10 +39,10 @@
 <p class="wl-note">A downloaded dictionary opens with KUKU: tap the file once it is downloaded, or import it in KUKU. Only files signed by NOON Tech open in KUKU.</p>
 <div class="wl-back" id="back" hidden><a class="button" id="back-link" href="#">Continue in KUKU</a></div>
 </main><footer><a class="brand small" href="../../../"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../../about/">About</a><a href="../../../contact/">Contact</a><a href="../../../privacy/">Privacy</a></nav></footer></div>
-<script src="kuku-page.js?v=2"></script>
+<script src="kuku-page.js?v=3"></script>
 <script>
 (function(){
-var K=window.KUKU_PAGE,tr=K.tr,el=K.el,data=null;
+var K=window.KUKU_PAGE,tr=K.tr,el=K.el,data=null,have={};
 function chip(kind,text){return el("span","chip "+kind,text);}
 function safe(u){return typeof u==="string"&&/^(\.\.\/[a-z]+\/(\?[cd]=[a-z]+)?|packs\/[a-zA-Z0-9.-]+\.kuku)$/.test(u)?u:null;}
 function withParams(u){return u.indexOf("../")===0?u+(u.indexOf("?")>0?"&":"?")+K.keep():u;}
@@ -60,7 +60,8 @@ function card(f,it){
  if(it.free&&safe(it.free.file)){
   chips.appendChild(chip("preview",tr("Free preview")+" · "+tr("{n} entries").replace("{n}",it.free.entries)));
   chips.appendChild(chip(it.full==="paid"?"paid":"later",tr(it.full==="paid"?"Full edition: paid":"Full edition: coming soon")));
-  var a=el("a","button",tr("Download {n} free entries").replace("{n}",it.free.entries));a.href=safe(it.free.file);a.setAttribute("download","");act.appendChild(a);
+  if(have[safe(it.free.file)]){var a=el("a","button",tr("Download {n} free entries").replace("{n}",it.free.entries));a.href=safe(it.free.file);a.setAttribute("download","");act.appendChild(a);}
+  else act.appendChild(el("span","button disabled",tr("Free preview coming soon")));
   if(it.full==="paid"&&safe(it.buy)){var b=el("a","button ghost",tr("Buy the full dictionary"));b.href=withParams(safe(it.buy));act.appendChild(b);}
  }else{
   var st=it.status||"later";
@@ -83,9 +84,12 @@ function render(){
  if(!n)box.appendChild(el("p","wl-empty",tr("Nothing matches your search.")));
  var h=location.hash.slice(1);if(!q&&h&&document.getElementById(h))document.getElementById(h).scrollIntoView();}
 K.ready(fetch("catalogue.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error(r.status);return r.json()})).then(function(d){
- data=d;render();K.onLang(render);document.getElementById("q").addEventListener("input",render);
+ data=d;
+ var paths=[];d.families.forEach(function(f){f.items.forEach(function(it){if(it.free&&safe(it.free.file))paths.push(safe(it.free.file))})});
+ return K.files(paths).then(function(h){have=h;render();K.onLang(render);});
+}).then(function(){document.getElementById("q").addEventListener("input",render);
  document.getElementById("q").placeholder=tr("Dictionaries, characters, languages…");
 }).catch(function(){document.getElementById("catalogue").replaceChildren(el("p","wl-empty",tr("The catalogue could not be loaded. Check your connection and try again.")));});
 })();
 </script>
-<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-21" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-22" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
