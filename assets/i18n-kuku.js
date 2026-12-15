@@ -205,6 +205,7 @@ window.NOON_JODER.push(...[
 ["Spanish", "Espagnol", "Español", "Spagnolo", "Spaans", "Spanisch"],
 ["French", "Français", "Francés", "Francese", "Frans", "Französisch"],
 ["English", "Anglais", "Inglés", "Inglese", "Engels", "Englisch"],
+["Yiddish", "Yiddish", "Yidis", "Yiddish", "Jiddisch", "Jiddisch"],
 ["Hebrew", "Hébreu", "Hebreo", "Ebraico", "Hebreeuws", "Hebräisch"],
 ["The same in Hebrew", "L’équivalent en hébreu", "Lo mismo en hebreo", "L’equivalente in ebraico", "Hetzelfde in het Hebreeuws", "Das Gleiche auf Hebräisch"],
 ["The same in English", "L’équivalent en anglais", "Lo mismo en inglés", "L’equivalente in inglese", "Hetzelfde in het Engels", "Das Gleiche auf Englisch"],
