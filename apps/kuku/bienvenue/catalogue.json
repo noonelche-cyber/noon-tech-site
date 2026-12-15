@@ -1,0 +1,318 @@
+{
+ "format": "noon-kuku-catalogue/1",
+ "note": "Page de bienvenue de KUKU (ouverte par l'appli à la première ouverture, puis par « Catalogue »). Statuts : free (inclus dans KUKU), un fichier free (aperçu gratuit), paid (payant), later (à venir). Un dictionnaire payant a \"full\": \"paid\" et sa fiche produit dans \"buy\" (apps/kuku/dico/). Jamais de montant ici : les prix vivent dans Stripe. Les noms restent tels quels (sauf \"translate\": true). Un texte est une phrase anglaise traduite par assets/i18n-kuku.js, ou un objet {en, fr, es, it, nl, de}. Un pack gratuit est un fichier .kuku signé dans packs/ (tools/bienvenue_packs.py, dépôt noon-kuku).",
+ "updated": "2026-12-14",
+ "kinds": {
+  "insultes": "Insults",
+  "dictons": "Sayings",
+  "expressions": "Idioms",
+  "locutions": "Set phrases"
+ },
+ "families": [
+  {
+   "id": "dicos",
+   "title": "Dictionaries",
+   "intro": "Insults, sayings, idioms and set phrases, explained with their meaning, their level and examples. Each dictionary opens with 30 free entries: download them now, the full editions follow.",
+   "items": [
+    {
+     "id": "noon.joder.es-ES",
+     "name": "¡JODER!",
+     "kind": "insultes",
+     "lang": "es-ES",
+     "age": 18,
+     "free": {
+      "entries": 40,
+      "file": "packs/noon.joder.es-ES.kuku"
+     },
+     "full": "paid"
+    },
+    {
+     "id": "noon.refranes.es-ES",
+     "name": "REFRANES",
+     "kind": "dictons",
+     "lang": "es-ES",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.refranes.es-ES.kuku"
+     },
+     "full": "paid",
+     "buy": "../dico/?d=refranes",
+     "full_entries": 60
+    },
+    {
+     "id": "noon.espresiones.es-ES",
+     "name": "ESPRESIONES",
+     "kind": "expressions",
+     "lang": "es-ES",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.espresiones.es-ES.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.locutiones.es-ES",
+     "name": "locutiones",
+     "kind": "locutions",
+     "lang": "es-ES",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.locutiones.es-ES.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.fauque.en",
+     "name": "FAUQUE",
+     "kind": "insultes",
+     "lang": "en",
+     "age": 18,
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.fauque.en.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.sayings.en",
+     "name": "Sayings",
+     "kind": "dictons",
+     "lang": "en",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.sayings.en.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.idioms.en",
+     "name": "Idioms",
+     "kind": "expressions",
+     "lang": "en",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.idioms.en.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.setphrases.en",
+     "name": "Set Phrases",
+     "kind": "locutions",
+     "lang": "en",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.setphrases.en.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.miel.fr",
+     "name": "MIEL",
+     "kind": "insultes",
+     "lang": "fr",
+     "age": 18,
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.miel.fr.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.proverbes.fr",
+     "name": "Proverbes",
+     "kind": "dictons",
+     "lang": "fr",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.proverbes.fr.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.expressions.fr",
+     "name": "Expressions",
+     "kind": "expressions",
+     "lang": "fr",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.expressions.fr.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.locutions.fr",
+     "name": "Locutions",
+     "kind": "locutions",
+     "lang": "fr",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.locutions.fr.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.locutions.he",
+     "name": "צירופי מילים",
+     "kind": "locutions",
+     "lang": "he",
+     "free": {
+      "entries": 30,
+      "file": "packs/noon.locutions.he.kuku"
+     },
+     "full": "later"
+    },
+    {
+     "id": "noon.chit.he",
+     "name": "CHIT",
+     "kind": "insultes",
+     "lang": "he",
+     "age": 18,
+     "status": "later"
+    },
+    {
+     "id": "noon.drek.yi",
+     "name": "DREK",
+     "kind": "insultes",
+     "lang": "yi",
+     "age": 18,
+     "status": "later"
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "title": "POP! characters",
+   "intro": "They pop up over your apps with a line, a gag and a rude face: no lessons, just the real language.",
+   "items": [
+    {
+     "id": "kuku",
+     "name": "Kuku",
+     "img": "kuku.png",
+     "say": "¡Cucú! ¿Me echabas de menos?",
+     "tag": "The cuckoo who springs out of your screen.",
+     "status": "free"
+    },
+    {
+     "id": "pelusa",
+     "name": "Pelusa",
+     "img": "kuku/pelusa_exit_tongue.webp",
+     "say": "¡Hola, solecito! Tienes cara de lunes.",
+     "tag": "The sweet little bunny. Not that sweet.",
+     "status": "paid",
+     "buy": "../get/?c=pelusa"
+    },
+    {
+     "id": "yaya",
+     "name": "Yaya",
+     "img": "kuku/yaya_exit_tongue.webp",
+     "say": "Me importa un pimiento lo que digas.",
+     "tag": "The grandmother who says it all.",
+     "status": "paid",
+     "buy": "../get/?c=yaya"
+    },
+    {
+     "id": "sancho",
+     "name": "Sancho",
+     "img": "kuku/sancho_exit_tongue.webp",
+     "say": "Con esa cara, ni Dulcinea te miraría.",
+     "tag": "The squire, straight out of Don Quixote.",
+     "status": "paid",
+     "buy": "../get/?c=sancho"
+    },
+    {
+     "id": "kloetje",
+     "name": "Kloetje",
+     "img": "kuku/kloetje_neutral.webp",
+     "say": "No me toques, que me despeinas.",
+     "tag": "The Maine Coon diva: greedy, lazy and proud of it.",
+     "status": "paid",
+     "buy": "../get/?c=kloetje"
+    },
+    {
+     "id": "david",
+     "name": "David",
+     "img": "kuku/david_neutral.webp",
+     "say": "Me vale gorro. Yo estoy con mi jazz.",
+     "tag": "Bored stiff, cigar in hand, with a Mexican accent.",
+     "status": "paid",
+     "buy": "../get/?c=david"
+    },
+    {
+     "id": "bella",
+     "name": "Bella",
+     "img": "kuku/bella_neutral.webp",
+     "say": "Huele a jamón. No me mientas, huele a jamón.",
+     "tag": "The old amstaff who thinks only of food and naps.",
+     "status": "paid",
+     "buy": "../get/?c=bella"
+    },
+    {
+     "id": "bouchon",
+     "name": "Bouchon",
+     "img": "kuku/bouchon_neutral.webp",
+     "say": "¡Ni harta de vino me pongo yo eso!",
+     "tag": "The zumba queen: vain, grumpy and stubborn as a mule.",
+     "status": "paid",
+     "buy": "../get/?c=bouchon"
+    },
+    {
+     "id": "moods",
+     "name": "Moods",
+     "img": "kuku/moods_neutral.webp",
+     "say": "Tu bocadillo estaba solito. Lo he adoptado.",
+     "tag": "The puppy terrorist: your cushions never stood a chance.",
+     "status": "paid",
+     "buy": "../get/?c=moods"
+    }
+   ]
+  },
+  {
+   "id": "profs",
+   "title": "Teachers",
+   "intro": "They teach: lessons, quizzes, reviews and the word of the day, right over your apps.",
+   "items": [
+    {
+     "id": "clara",
+     "name": "Clara",
+     "img": "kuku/clara_neutral.webp",
+     "say": "«Meter la pata»: equivocarse. Tú la metes mucho, cariño.",
+     "tag": "Patient, warm, deadpan.",
+     "status": "free"
+    },
+    {
+     "id": "bruno",
+     "name": "Bruno",
+     "img": "kuku/bruno_neutral.webp",
+     "say": "«Cuatro gatos»: muy poca gente. Como en mis clases.",
+     "tag": "Fired from maths, punished: language teacher.",
+     "status": "free"
+    },
+    {
+     "id": "ferula",
+     "name": "Madame Férula",
+     "img": "kuku/ferula_neutral.webp",
+     "tag": "The punishment version. 18+",
+     "status": "later",
+     "age": 18
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "title": "Your own character",
+   "intro": "You, your pet or a creature you invent, made from your photos: we draw it, write its lines in your language and record its voice.",
+   "items": [
+    {
+     "id": "custom",
+     "name": "Your character",
+     "translate": true,
+     "img": "kuku.png",
+     "tag": "Send 3 to 5 photos, approve the drawing, receive your character as a .kuku file.",
+     "status": "paid",
+     "buy": "../custom/"
+    }
+   ]
+  }
+ ]
+}

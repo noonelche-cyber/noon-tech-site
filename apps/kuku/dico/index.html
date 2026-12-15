@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#151617"><title>Dictionary · KUKU · NOON Tech</title><link rel="stylesheet" href="../../../assets/style.css?v=espresiones-1"><link rel="icon" type="image/png" href="../../../assets/noontech-logo.png?v=20260912"><link rel="apple-touch-icon" href="../../../assets/noontech-logo.png?v=20260912">
+<style>
+.wl{max-width:1100px;padding:56px 0 110px}
+.wl h1{font-size:clamp(40px,6vw,72px);letter-spacing:-2px;margin:14px 0 16px}
+.wl .lead{font-size:21px;color:#e8e9e3;max-width:760px;margin:0 0 18px}
+.wl-legend{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px;padding:0;list-style:none}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.chip.free{background:#b9f478;color:#151617}.chip.paid{background:#f07aa4;color:#151617}.chip.preview{background:#ffd36e;color:#151617}.chip.later{background:#30332c;color:#c6c9c0}.chip.age{background:#151617;color:#f4f4ef;border:1px solid #5a5c56}
+.wl-fam{margin-top:54px}
+.wl-fam>h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-1px;margin:0 0 8px}
+.wl-fam>p{color:#c6c9c0;max-width:760px;margin:0 0 22px}
+.wl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.wl-card{background:#222424;border:1px solid #38393a;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.wl-card h3{font-size:24px;letter-spacing:-.5px;margin:0;overflow-wrap:anywhere}
+.wl-card .meta{font-size:13px;color:#a7aaa1;margin:0}
+.wl-card .tag{font-size:15px;font-weight:400;min-height:0;margin:0;color:#dfe1da;line-height:1.45}
+.wl-card .say{font-size:14px;font-style:italic;color:#f4f4ef;background:#2d2f2e;border-radius:12px;padding:8px 12px;margin:0}
+.wl-card .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.wl-card .act{display:flex;flex-wrap:wrap;gap:8px}
+.wl-card .button{margin:0;padding:11px 16px;font-size:14px}
+.wl-card .button.ghost{background:transparent;color:#f4f4ef;border:1px solid #5a5c56}
+.wl-pic{height:150px;border-radius:12px;background:#2d2f2e;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.wl-pic img{max-height:146px;max-width:100%;object-fit:contain}
+.wl-note{color:#a7aaa1;font-size:14px;margin-top:40px}
+.wl-back{position:fixed;left:0;right:0;bottom:0;z-index:3;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#151617ee;border-top:1px solid #38393a;display:flex;justify-content:center}
+.wl-back .button{margin:0;width:100%;max-width:520px;text-align:center;font-size:17px}
+.wl-back[hidden]{display:none}
+.wl-empty{color:#a7aaa1}
+.wl-search{margin:18px 0 0;display:flex;flex-direction:column;gap:6px;max-width:520px}.wl-search label{font-size:13px;color:#a7aaa1}.wl-search input{font:inherit;font-size:17px;padding:12px 14px;border-radius:10px;border:1px solid #5a5c56;background:#222424;color:#f4f4ef}
+@media(max-width:650px){.wl{padding:36px 0 110px}.wl .lead{font-size:18px}.wl-grid{grid-template-columns:1fr}}
+.dc{max-width:760px}.dc .notice{border-left:4px solid #b9f478;background:#222424;border-radius:8px;padding:12px 16px;color:#f4f4ef;margin:18px 0}
+.dc .notice.cancel{border-left-color:#ffd36e}.dc .act{display:flex;flex-direction:column;gap:12px;margin:22px 0;max-width:460px}
+.dc .act .button,.dc .act button.button{margin:0;text-align:center;font-size:17px;border:0;cursor:pointer;font-family:inherit;width:100%}
+.dc .act .button.ghost{background:#f07aa4;color:#151617}.dc .act form{margin:0}
+.dc .facts{list-style:none;padding:0;margin:14px 0;display:flex;flex-direction:column;gap:6px;color:#dfe1da}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl dc">
+<p class="eyebrow">KUKU · DICTIONARY</p>
+<h1 id="name" translate="no">KUKU</h1>
+<p class="lead" id="meta"></p>
+<div id="state"></div>
+<ul class="facts" id="facts"></ul>
+<div class="act" id="act"></div>
+<p class="wl-note">Payment is made by card through Stripe, on a secure page. The server checks the payment with Stripe before handing over the file.</p>
+<p class="wl-note" id="test-cards" hidden>Acceptance site, Stripe test mode: no real payment. Card 4242 4242 4242 4242, any future date, any CVC.</p>
+<p><a id="all" href="../bienvenue/">← Everything in KUKU</a></p>
+<div class="wl-back" id="back" hidden><a class="button" id="back-link" href="#">Continue in KUKU</a></div>
+</main><footer><a class="brand small" href="../../../"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../../about/">About</a><a href="../../../contact/">Contact</a><a href="../../../privacy/">Privacy</a></nav></footer></div>
+<script src="../bienvenue/kuku-page.js?v=3"></script>
+<script>
+(function(){
+var K=window.KUKU_PAGE,tr=K.tr,el=K.el,d=K.param("d");
+if(typeof d!=="string"||!/^[a-z]+$/.test(d))d="";
+var sid=K.param("session_id");if(typeof sid!=="string"||!/^cs_[A-Za-z0-9_]+$/.test(sid))sid="";
+var cancelled=K.param("cancelled")==="1",item=null,have=false;
+function render(){
+ if(!item)return;
+ document.getElementById("name").textContent=item.name;
+ document.getElementById("meta").textContent=tr(data.kinds[item.kind]||"")+" · "+K.langName(item.lang);
+ var st=document.getElementById("state");st.replaceChildren();
+ if(cancelled)st.appendChild(el("p","notice cancel",tr("Payment cancelled: nothing was charged. The free preview is still yours.")));
+ if(sid)st.appendChild(el("p","notice",tr("Payment received. Download the full dictionary, then open it with KUKU: your favourites and your progress are kept.")));
+ var f=document.getElementById("facts");f.replaceChildren();
+ f.appendChild(el("li",null,"✓ "+tr("Free preview: {n} entries").replace("{n}",item.free.entries)));
+ if(item.full_entries)f.appendChild(el("li",null,"✓ "+tr("Full dictionary: {n} entries, the free ones included, with the same entries").replace("{n}",item.full_entries)));
+ f.appendChild(el("li",null,"✓ "+tr("Your favourites and your progress stay when you move to the full dictionary")));
+ var a=document.getElementById("act");a.replaceChildren();
+ if(sid&&K.shop){var g=el("a","button",tr("Download the full dictionary"));g.href=K.shop+"/download?session_id="+encodeURIComponent(sid);g.setAttribute("download","");a.appendChild(g);}
+ if(have){var fr=el("a","button"+(sid?" ghost":""),tr("Download {n} free entries").replace("{n}",item.free.entries));fr.href="../bienvenue/"+item.free.file;fr.setAttribute("download","");a.appendChild(fr);}
+ else{var y=el("span","button disabled",tr("Free preview coming soon"));y.setAttribute("aria-disabled","true");a.appendChild(y);}
+ if(!sid){
+  if(K.shop&&item.full==="paid"){var form=el("form");form.method="post";form.action=K.shop+"/checkout?d="+d+"&"+K.keep();
+   var b=el("button","button ghost",tr("Buy the full dictionary"));b.type="submit";form.appendChild(b);a.appendChild(form);}
+  else{var x=el("span","button disabled",tr("Purchase coming soon"));x.setAttribute("aria-disabled","true");a.appendChild(x);}}
+ document.getElementById("test-cards").hidden=!K.shop;
+ document.getElementById("all").href="../bienvenue/?"+K.keep();}
+var data=null;
+K.ready(fetch("../bienvenue/catalogue.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error(r.status);return r.json()})).then(function(c){
+ data=c;c.families.forEach(function(f){f.items.forEach(function(it){if(it.free&&it.id==="noon."+d+"."+it.lang)item=it})});
+ // a dictionary above the child's age is not offered here either
+ if(item&&K.age!=null&&(item.age||0)>K.age)item=null;
+ if(!item){document.getElementById("state").replaceChildren(el("p","notice cancel",tr("This dictionary is not in the catalogue.")));return;}
+ if(!/^packs\/[a-zA-Z0-9.-]+\.kuku$/.test(item.free.file||""))return render(),K.onLang(render);
+ var u="../bienvenue/"+item.free.file;
+ return K.files([u]).then(function(h){have=!!h[u];render();K.onLang(render);});
+});
+})();
+</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-22" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>

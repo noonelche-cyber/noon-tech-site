@@ -1,0 +1,3 @@
+# free dictionaries of the welcome page: signed .kuku files built by tools/bienvenue_packs.py (noon-kuku);
+# test-key files for the acceptance site never come here, the production ones are added when the page is published
+apps/kuku/bienvenue/packs/
