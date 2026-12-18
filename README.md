@@ -60,3 +60,7 @@ La présentation distingue la version Android en test (0.2.0), le portage iOS en
 - privacy/kuku/ : confidentialité de l'app et des commandes (français, anglais, espagnol).
 - Traductions des pages KUKU dans assets/i18n-kuku.js (6 langues), chargé avant assets/i18n.js.
 - Les fichiers .kuku sont signés par NOON Tech ; l'app refuse un fichier modifié. Pour mettre à jour un personnage, le ré-emballer et le re-signer avec l'outil de signature, puis le déposer comme modèle dans la boutique (noon-kuku, server/kuku-shop) : après paiement Stripe, elle fabrique un fichier au nom de l’acheteur (license.json signé, affiché sous le personnage dans KUKU). Quand la boutique est en ligne, renseigner son adresse (SHOP) dans apps/kuku/get/index.html. KUKU est rangé dans la collection Language.
+
+## Indexation
+
+`python3 scripts/sitemap.py` régénère `sitemap.xml` (toutes les pages `index.html` sauf celles en `noindex`, date du dernier commit, alternatives hreflang reprises des pages) et ajoute une balise canonical aux pages qui n'en ont pas. À relancer après chaque ajout ou modification de page. Seules `apps/kuku/get/` et `apps/kuku/dico/` sont volontairement en `noindex` : ce sont des pages d'achat et de téléchargement pilotées par un paramètre (`?c=`, `?d=`), que la Search Console signale comme « Exclue par la balise noindex ».
