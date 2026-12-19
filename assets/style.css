@@ -112,8 +112,18 @@ header{flex-wrap:wrap;padding:22px 0}.language-picker{display:flex;align-items:c
 .kiku-spot .eyebrow,.kiku-spot h2{color:#00696b}
 .kiku-spot .dot{background:#00696b;flex-shrink:0}
 .kiku-spot .kiku-note{font-size:16px;line-height:1.55;color:#393735;margin:0}
-.kiku-spot img{display:block;width:100%;height:auto;border-radius:50%}
+.kiku-spot > img{display:block;width:100%;height:auto;border-radius:50%}
 @media(max-width:760px){
   .kiku-spot{grid-template-columns:1fr;gap:14px}
-  .kiku-spot img{width:min(72%,245px);margin:auto;grid-row:1}
+  .kiku-spot > img{width:min(72%,245px);margin:auto;grid-row:1}
+}
+
+/* Keep the original paper lettering in proportion at every card size. */
+img.noon-wordmark{display:block;height:auto;max-width:100%;object-fit:contain}
+img.wm-hero{width:clamp(170px,22vw,280px)}
+.kuku-copy > img.wm-hero{margin:0 0 16px}
+img.wm-intro{width:clamp(140px,18vw,220px);margin-bottom:16px}
+img.wm-mini{display:inline-block;width:96px;vertical-align:middle}
+@media(max-width:760px){
+  .kuku-copy img.wm-hero{width:162px}
 }
