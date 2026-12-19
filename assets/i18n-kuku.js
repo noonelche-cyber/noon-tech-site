@@ -303,3 +303,9 @@ window.NOON_JODER.push(...[
 ["← Everything in KUKU", "← Tout KUKU", "← Todo KUKU", "← Tutto KUKU", "← Alles in KUKU", "← Alles in KUKU"],
 ["This dictionary is not in the catalogue.", "Ce dictionnaire n’est pas dans le catalogue.", "Este diccionario no está en el catálogo.", "Questo dizionario non è nel catalogo.", "Dit woordenboek staat niet in de catalogus.", "Dieses Wörterbuch ist nicht im Katalog."],
 ]);
+
+window.NOON_JODER.push(
+  ["COMING SOON · AGES 4–12","BIENTÔT DISPONIBLE · 4–12 ANS","PRÓXIMAMENTE · DE 4 A 12 AÑOS","IN ARRIVO · 4–12 ANNI","BINNENKORT · 4–12 JAAR","DEMNÄCHST · 4–12 JAHRE"],
+  ["Can you find the treasure before Max does? Learn English or Spanish with picture games, clues and everyday phrases.","Trouveras-tu le trésor avant Max ? Apprends l’anglais ou l’espagnol avec des jeux en images, des indices et des phrases du quotidien.","¿Encontrarás el tesoro antes que Max? Aprende inglés o español con juegos de imágenes, pistas y conversaciones cotidianas.","Troverai il tesoro prima di Max? Impara l’inglese o lo spagnolo con giochi illustrati, indizi e dialoghi quotidiani.","Vind jij de schat eerder dan Max? Leer Engels of Spaans met plaatjes, aanwijzingen en alledaagse gesprekken.","Findest du den Schatz vor Max? Lerne Englisch oder Spanisch mit Bilderspielen, Hinweisen und Alltagsgesprächen."],
+  ["A separate app for children, with nine mini dictionaries and three age groups.","Une application à part pour les enfants, avec neuf mini-dicos répartis en trois tranches d’âge.","Una aplicación independiente para niños, con nueve minidiccionarios para tres grupos de edad.","Un’app dedicata ai bambini, con nove mini dizionari per tre fasce d’età.","Een aparte app voor kinderen met negen miniwoordenboeken voor drie leeftijdsgroepen.","Eine eigene App für Kinder mit neun Miniwörterbüchern für drei Altersgruppen."]
+);
