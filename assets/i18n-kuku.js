@@ -1,6 +1,14 @@
 // KUKU pages: English, French, Spanish, Italian, Dutch, German
 window.NOON_JODER = window.NOON_JODER || [];
 window.NOON_JODER.push(...[
+["Read a short exchange from each dictionary. Tap to reveal Bruno’s reply.", "Découvre un échange par dico. Touche le bouton pour lire la réponse de Bruno.", "Lee un diálogo de cada diccionario. Pulsa para ver la respuesta de Bruno.", "Leggi un dialogo per dizionario. Tocca per scoprire la risposta di Bruno.", "Lees een dialoog uit elk woordenboek. Tik om Bruno’s antwoord te zien.", "Lies einen Dialog aus jedem Wörterbuch. Tippe, um Brunos Antwort zu sehen."],
+["Read the dialogue", "Lire le dialogue", "Leer el diálogo", "Leggi il dialogo", "Lees de dialoog", "Dialog lesen"],
+["Bruno’s reply", "La réplique de Bruno", "La réplica de Bruno", "La risposta di Bruno", "Bruno’s antwoord", "Brunos Antwort"],
+["15 dictionaries, 5 languages", "15 dicos, 5 langues", "15 diccionarios, 5 idiomas", "15 dizionari, 5 lingue", "15 woordenboeken, 5 talen", "15 Wörterbücher, 5 Sprachen"],
+["Clara starts. How will Bruno answer?", "Clara commence. Que va répondre Bruno ?", "Clara empieza. ¿Qué contestará Bruno?", "Inizia Clara. Come risponderà Bruno?", "Clara begint. Wat zal Bruno antwoorden?", "Clara fängt an. Was antwortet Bruno?"],
+["Browse all previews", "Voir tous les aperçus", "Ver todas las muestras", "Vedi tutte le anteprime", "Bekijk alle voorproefjes", "Alle Vorschauen ansehen"],
+["In the app preview · {n} entries", "Dans l’aperçu de l’appli · {n} fiches", "En la vista previa de la app · {n} fichas", "Nell’anteprima dell’app · {n} schede", "In de app-preview · {n} kaarten", "In der App-Vorschau · {n} Einträge"],
+
 ["Expressions explained in 10 languages", "Expressions expliquées en 10 langues", "Expresiones explicadas en 10 idiomas", "Espressioni spiegate in 10 lingue", "Uitdrukkingen uitgelegd in 10 talen", "Redewendungen in 10 Sprachen erklärt"],
 ["KUKU · NOON Tech", "KUKU · NOON Tech", "KUKU · NOON Tech", "KUKU · NOON Tech", "KUKU · NOON Tech", "KUKU · NOON Tech"],
 ["Even in your own language, there are still words to discover.", "Même dans ta langue, il te reste des mots à découvrir.", "Incluso en tu propio idioma, aún te quedan palabras por descubrir.", "Anche nella tua lingua, ti restano parole da scoprire.", "Zelfs in je eigen taal zijn er nog woorden te ontdekken.", "Selbst in deiner eigenen Sprache gibt es noch Wörter zu entdecken."],

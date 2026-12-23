@@ -1,7 +1,7 @@
 {
  "format": "noon-kuku-catalogue/1",
  "note": "Page de bienvenue de KUKU (ouverte par l'appli à la première ouverture, puis par « Catalogue »). Statuts : free (inclus dans KUKU), un fichier free (aperçu gratuit), paid (payant), later (à venir). Un dictionnaire payant a \"full\": \"paid\" et sa fiche produit dans \"buy\" (apps/kuku/dico/). Jamais de montant ici : les prix vivent dans Stripe. Les noms restent tels quels (sauf \"translate\": true). Un texte est une phrase anglaise traduite par assets/i18n-kuku.js, ou un objet {en, fr, es, it, nl, de}. Un pack gratuit est un fichier .kuku signé dans packs/ (tools/bienvenue_packs.py, dépôt noon-kuku).",
- "updated": "2026-12-14",
+ "updated": "2026-12-23",
  "kinds": {
   "insultes": "Insults",
   "dictons": "Sayings",
@@ -12,7 +12,7 @@
   {
    "id": "dicos",
    "title": "Dictionaries",
-   "intro": "Insults, sayings, idioms and set phrases, explained with their meaning, their level and examples. Each dictionary opens with 30 free entries: download them now, the full editions follow.",
+   "intro": "Read a short exchange from each dictionary. Tap to reveal Bruno’s reply.",
    "items": [
     {
      "id": "noon.joder.es-ES",
@@ -24,11 +24,40 @@
       "entries": 40,
       "file": "packs/noon.joder.es-ES.kuku"
      },
-     "full": "paid"
+     "full": "paid",
+     "sample": {
+      "slug": "joder",
+      "lines": [
+       "gilipollas",
+       "¿Me llamas o te presentas?"
+      ],
+      "translations": {
+       "fr": [
+        "Crétin !",
+        "Tu m’appelles ou tu te présentes ?"
+       ],
+       "en": [
+        "Idiot!",
+        "Are you calling me or introducing yourself?"
+       ],
+       "it": [
+        "Cretino!",
+        "Mi chiami o ti presenti?"
+       ],
+       "nl": [
+        "Sukkel!",
+        "Roep je me of stel je je voor?"
+       ],
+       "de": [
+        "Blödmann!",
+        "Rufst du mich oder stellst du dich vor?"
+       ]
+      }
+     }
     },
     {
      "id": "noon.refranes.es-ES",
-     "name": "REFRANES",
+     "name": "refranES",
      "kind": "dictons",
      "lang": "es-ES",
      "free": {
@@ -37,18 +66,76 @@
      },
      "full": "paid",
      "buy": "../dico/?d=refranes",
-     "full_entries": 60
+     "full_entries": 60,
+     "sample": {
+      "slug": "refranes",
+      "lines": [
+       "Más vale tarde que nunca.",
+       "La boda fue ayer."
+      ],
+      "translations": {
+       "fr": [
+        "Mieux vaut tard que jamais.",
+        "Le mariage était hier."
+       ],
+       "en": [
+        "Better late than never.",
+        "The wedding was yesterday."
+       ],
+       "it": [
+        "Meglio tardi che mai.",
+        "Il matrimonio era ieri."
+       ],
+       "nl": [
+        "Beter laat dan nooit.",
+        "De bruiloft was gisteren."
+       ],
+       "de": [
+        "Besser spät als nie.",
+        "Die Hochzeit war gestern."
+       ]
+      }
+     }
     },
     {
      "id": "noon.espresiones.es-ES",
-     "name": "ESPRESIONES",
+     "name": "ESpresiones",
      "kind": "expressions",
      "lang": "es-ES",
      "free": {
       "entries": 30,
       "file": "packs/noon.espresiones.es-ES.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "espresiones",
+      "lines": [
+       "¡Qué guay!",
+       "¡Claro, la multa la pago yo!"
+      ],
+      "translations": {
+       "fr": [
+        "Trop cool !",
+        "Bien sûr, c’est moi qui paie l’amende !"
+       ],
+       "en": [
+        "How cool!",
+        "Of course, I’m paying the fine!"
+       ],
+       "it": [
+        "Che bello!",
+        "Certo, la multa la pago io!"
+       ],
+       "nl": [
+        "Wat gaaf!",
+        "Tuurlijk, ik betaal de boete!"
+       ],
+       "de": [
+        "Wie cool!",
+        "Klar, ich zahle ja die Strafe!"
+       ]
+      }
+     }
     },
     {
      "id": "noon.locutiones.es-ES",
@@ -59,11 +146,40 @@
       "entries": 30,
       "file": "packs/noon.locutiones.es-ES.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "locutiones",
+      "lines": [
+       "Estar de mala uva",
+       "¿Otra vez sin café?"
+      ],
+      "translations": {
+       "fr": [
+        "Être de mauvais poil",
+        "Encore sans café ?"
+       ],
+       "en": [
+        "To be in a bad mood",
+        "No coffee again?"
+       ],
+       "it": [
+        "Essere di cattivo umore",
+        "Di nuovo senza caffè?"
+       ],
+       "nl": [
+        "Een slecht humeur hebben",
+        "Alweer geen koffie gehad?"
+       ],
+       "de": [
+        "Schlecht gelaunt sein",
+        "Schon wieder keinen Kaffee gehabt?"
+       ]
+      }
+     }
     },
     {
      "id": "noon.fauque.en",
-     "name": "FAUQUE",
+     "name": "FAUQUE!",
      "kind": "insultes",
      "lang": "en",
      "age": 18,
@@ -71,7 +187,36 @@
       "entries": 30,
       "file": "packs/noon.fauque.en.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "fauque",
+      "lines": [
+       "Idiot!",
+       "Family name, is it?"
+      ],
+      "translations": {
+       "fr": [
+        "Idiot !",
+        "C’est ton nom de famille ?"
+       ],
+       "es": [
+        "¡Idiota!",
+        "¿Es tu apellido?"
+       ],
+       "it": [
+        "Idiota!",
+        "È il tuo cognome?"
+       ],
+       "nl": [
+        "Idioot!",
+        "Is dat je achternaam?"
+       ],
+       "de": [
+        "Idiot!",
+        "Ist das dein Nachname?"
+       ]
+      }
+     }
     },
     {
      "id": "noon.sayings.en",
@@ -82,7 +227,36 @@
       "entries": 30,
       "file": "packs/noon.sayings.en.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "sayings",
+      "lines": [
+       "Better late than never.",
+       "The funeral was Tuesday."
+      ],
+      "translations": {
+       "fr": [
+        "Mieux vaut tard que jamais.",
+        "L’enterrement était mardi."
+       ],
+       "es": [
+        "Más vale tarde que nunca.",
+        "El entierro fue el martes."
+       ],
+       "it": [
+        "Meglio tardi che mai.",
+        "Il funerale era martedì."
+       ],
+       "nl": [
+        "Beter laat dan nooit.",
+        "De begrafenis was dinsdag."
+       ],
+       "de": [
+        "Besser spät als nie.",
+        "Die Beerdigung war am Dienstag."
+       ]
+      }
+     }
     },
     {
      "id": "noon.idioms.en",
@@ -93,7 +267,36 @@
       "entries": 30,
       "file": "packs/noon.idioms.en.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "idioms",
+      "lines": [
+       "Cool!",
+       "That's the draught."
+      ],
+      "translations": {
+       "fr": [
+        "Cool !",
+        "C’est le courant d’air."
+       ],
+       "es": [
+        "¡Qué fresco!",
+        "Es la corriente de aire."
+       ],
+       "it": [
+        "Che fresco!",
+        "È lo spiffero."
+       ],
+       "nl": [
+        "Cool!",
+        "Dat is de tocht."
+       ],
+       "de": [
+        "Cool!",
+        "Das ist die Zugluft."
+       ]
+      }
+     }
     },
     {
      "id": "noon.setphrases.en",
@@ -104,11 +307,40 @@
       "entries": 30,
       "file": "packs/noon.setphrases.en.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "setphrases",
+      "lines": [
+       "To let the cat out of the bag",
+       "It needed air."
+      ],
+      "translations": {
+       "fr": [
+        "Vendre la mèche",
+        "Le chat avait besoin d’air."
+       ],
+       "es": [
+        "Irse de la lengua",
+        "El gato necesitaba aire."
+       ],
+       "it": [
+        "Svelare il segreto",
+        "Al gatto serviva aria."
+       ],
+       "nl": [
+        "De aap uit de mouw laten komen",
+        "De kat had lucht nodig."
+       ],
+       "de": [
+        "Die Katze aus dem Sack lassen",
+        "Sie brauchte Luft."
+       ]
+      }
+     }
     },
     {
      "id": "noon.miel.fr",
-     "name": "MIEL",
+     "name": "MIEL!",
      "kind": "insultes",
      "lang": "fr",
      "age": 18,
@@ -116,7 +348,36 @@
       "entries": 30,
       "file": "packs/noon.miel.fr.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "miel",
+      "lines": [
+       "andouille",
+       "Et toi, tu fais la moutarde ?"
+      ],
+      "translations": {
+       "en": [
+        "You sausage!",
+        "And you supply the mustard?"
+       ],
+       "es": [
+        "¡Pedazo de salchicha!",
+        "¿Y tú pones la mostaza?"
+       ],
+       "it": [
+        "Salame!",
+        "E tu ci metti la senape?"
+       ],
+       "nl": [
+        "Stomme worst!",
+        "En jij zorgt voor de mosterd?"
+       ],
+       "de": [
+        "Du Würstchen!",
+        "Und du gibst deinen Senf dazu?"
+       ]
+      }
+     }
     },
     {
      "id": "noon.proverbes.fr",
@@ -127,7 +388,36 @@
       "entries": 30,
       "file": "packs/noon.proverbes.fr.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "proverbes",
+      "lines": [
+       "Mieux vaut tard que jamais.",
+       "Le train est parti."
+      ],
+      "translations": {
+       "en": [
+        "Better late than never.",
+        "The train has left."
+       ],
+       "es": [
+        "Más vale tarde que nunca.",
+        "El tren ya salió."
+       ],
+       "it": [
+        "Meglio tardi che mai.",
+        "Il treno è partito."
+       ],
+       "nl": [
+        "Beter laat dan nooit.",
+        "De trein is vertrokken."
+       ],
+       "de": [
+        "Besser spät als nie.",
+        "Der Zug ist schon weg."
+       ]
+      }
+     }
     },
     {
      "id": "noon.expressions.fr",
@@ -138,7 +428,36 @@
       "entries": 30,
       "file": "packs/noon.expressions.fr.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "expressions",
+      "lines": [
+       "Trop cool !",
+       "C'est mon frigo."
+      ],
+      "translations": {
+       "en": [
+        "So cool!",
+        "That’s my fridge."
+       ],
+       "es": [
+        "¡Qué guay!",
+        "Es mi nevera."
+       ],
+       "it": [
+        "Che fresco!",
+        "È il mio frigo."
+       ],
+       "nl": [
+        "Zo cool!",
+        "Dat is mijn koelkast."
+       ],
+       "de": [
+        "Echt cool!",
+        "Das ist mein Kühlschrank."
+       ]
+      }
+     }
     },
     {
      "id": "noon.locutions.fr",
@@ -149,7 +468,36 @@
       "entries": 30,
       "file": "packs/noon.locutions.fr.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "locutions",
+      "lines": [
+       "Avoir le coup de foudre",
+       "Pour le livreur ou la pizza ?"
+      ],
+      "translations": {
+       "en": [
+        "To fall in love at first sight",
+        "With the delivery guy or the pizza?"
+       ],
+       "es": [
+        "Enamorarse a primera vista",
+        "¿Del repartidor o de la pizza?"
+       ],
+       "it": [
+        "Avere un colpo di fulmine",
+        "Per il fattorino o per la pizza?"
+       ],
+       "nl": [
+        "Op slag verliefd worden",
+        "Op de bezorger of op de pizza?"
+       ],
+       "de": [
+        "Liebe auf den ersten Blick",
+        "In den Lieferanten oder die Pizza verliebt?"
+       ]
+      }
+     }
     },
     {
      "id": "noon.locutions.he",
@@ -160,23 +508,138 @@
       "entries": 30,
       "file": "packs/noon.locutions.he.kuku"
      },
-     "full": "later"
+     "full": "later",
+     "sample": {
+      "slug": "locutionshe",
+      "lines": [
+       "על הפנים",
+       "ראית את המחיר?"
+      ],
+      "translations": {
+       "fr": [
+        "C’est affreux !",
+        "Tu as vu le prix ?"
+       ],
+       "en": [
+        "It’s awful!",
+        "Did you see the price?"
+       ],
+       "es": [
+        "¡Qué horror!",
+        "¿Viste el precio?"
+       ],
+       "it": [
+        "Che orrore!",
+        "Hai visto il prezzo?"
+       ],
+       "nl": [
+        "Vreselijk!",
+        "Heb je de prijs gezien?"
+       ],
+       "de": [
+        "Furchtbar!",
+        "Hast du den Preis gesehen?"
+       ]
+      },
+      "roman": [
+       "Al ha-panim",
+       "Ra'it et ha-mekhir?"
+      ]
+     }
     },
     {
      "id": "noon.chit.he",
-     "name": "CHIT",
+     "name": "CHIT!",
      "kind": "insultes",
      "lang": "he",
      "age": 18,
-     "status": "later"
+     "sample": {
+      "slug": "chit",
+      "lines": [
+       "חצוף",
+       "רק ביקשתי את העודף שלי!"
+      ],
+      "translations": {
+       "fr": [
+        "Culotté !",
+        "J’ai juste demandé ma monnaie !"
+       ],
+       "en": [
+        "Cheeky!",
+        "I only asked for my change!"
+       ],
+       "es": [
+        "¡Descarado!",
+        "¡Solo pedí mi cambio!"
+       ],
+       "it": [
+        "Sfacciato!",
+        "Ho solo chiesto il resto!"
+       ],
+       "nl": [
+        "Brutaal!",
+        "Ik vroeg alleen om mijn wisselgeld!"
+       ],
+       "de": [
+        "Frechheit!",
+        "Ich hab doch nur nach meinem Wechselgeld gefragt!"
+       ]
+      },
+      "roman": [
+       "khatsuf",
+       "rak bikashti et haodef sheli"
+      ]
+     },
+     "free": {
+      "entries": 30
+     }
     },
     {
      "id": "noon.drek.yi",
-     "name": "DREK",
+     "name": "DREK!",
      "kind": "insultes",
      "lang": "yi",
      "age": 18,
-     "status": "later"
+     "sample": {
+      "slug": "drek",
+      "lines": [
+       "נודניק",
+       "און דאָך ענטפֿערסטו מיר!"
+      ],
+      "translations": {
+       "fr": [
+        "Casse-pieds !",
+        "Et pourtant tu me réponds !"
+       ],
+       "en": [
+        "Pest!",
+        "And yet you answer me!"
+       ],
+       "es": [
+        "¡Pesado!",
+        "¡Y aun así me contestas!"
+       ],
+       "it": [
+        "Seccatore!",
+        "Eppure mi rispondi!"
+       ],
+       "nl": [
+        "Zeurpiet!",
+        "En toch antwoord je me!"
+       ],
+       "de": [
+        "Nervensäge!",
+        "Und trotzdem antwortest du mir!"
+       ]
+      },
+      "roman": [
+       "nudnik",
+       "Un dokh entferstu mir!"
+      ]
+     },
+     "free": {
+      "entries": 20
+     }
     }
    ]
   },

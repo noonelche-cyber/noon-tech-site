@@ -69,14 +69,15 @@
 .kk-dicos .ph{display:flex;align-items:center;justify-content:center;font-size:26px;background:#2c2f2e}
 .kk-dicos strong{display:block;color:#f4f4ef;font-size:17px}
 .kk-dicos span span,.kk-dicos em{display:block;font-size:14px;color:#c6c9c0}
-.kk-dicos em{font-style:normal;color:#f07aa4;font-weight:700;margin-top:2px}
+.kk-dicos em span{display:inline;color:inherit;font:inherit}.kk-dicos a>span:last-child{min-width:0;overflow-wrap:anywhere}.kk-dicos em{font-style:normal;color:#f07aa4;font-weight:700;margin-top:2px}
 .kk-dicos .tag{position:relative;flex:none;width:136px;height:56px;margin:4px 0;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font:900 18px/1 "Arial Black",system-ui,sans-serif;letter-spacing:-.01em;transform:rotate(-2deg);box-shadow:3px 3px 0 rgba(0,0,0,.35);white-space:nowrap}
 .kk-dicos .tag.long{font-size:14px}
 .kk-dicos .tag i{position:absolute;top:-7px;right:-6px;font:800 10px/1 system-ui,sans-serif;font-style:normal;background:#151617;color:#fff;padding:3px 5px;border-radius:6px;letter-spacing:.04em}
 .kk-dicos li > a > span:last-child > span:first-child,.kk-dicos li > span:last-child > span:first-child{font-size:15px;color:#dcded6}
 .bk-es{background:#d9483b}.bk-fr{background:#2f8f6a}.bk-en{background:#7b55c9}.bk-he{background:#2f6fd0}.bk-yi{background:#c9771a}
 h3.kk-lang{margin:28px 0 0;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#c6c9c0}
-@media(max-width:650px){.kk-dicos{grid-template-columns:1fr}}
+@media(max-width:420px){.kk-dicos a{padding:12px;gap:12px}.kk-dicos a .tag{width:43%;font-size:15px}.kk-dicos a .tag.long{font-size:12px}}
+@media(max-width:760px){.kk-dicos{grid-template-columns:1fr}}
 @media(max-width:900px){.kk-teachers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.kk-chars{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-features{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.kk-hero{grid-template-columns:1fr;padding:30px 22px 0}.kk-hero .kk-text{padding-bottom:0}.kk-stage{height:300px}}
@@ -162,18 +163,17 @@ h3.kk-lang{margin:28px 0 0;font-size:15px;letter-spacing:.08em;text-transform:up
 </div>
 <p class="notice">Each character you buy is made out to you: your name shows under it in KUKU. Please do not share the file.</p>
 <p class="muted">Only files signed by NOON Tech open in KUKU: a modified file is refused.</p>
-<h2 id="dictionaries">The dictionaries</h2>
-<p>The lines and lessons in KUKU come from the NOON dictionaries, one app per theme.</p>
-<p>Each entry carries its level, its rudeness and a minimum age, and each pack its own minimum age. KUKU filters on all three everywhere: the dictionary, search, favourites already saved, widgets and audio. An entry blocked by the profile can't be shown or played back, even from an old favourite. 18+ packs are locked in the child profile.</p>
-<p>¡JODER! comes in two editions: Free, 40 entries, and Premium, 345 entries with audio for each word, its examples and the intonations that change the meaning (six for « ¡Joder! » alone). Each entry has its level, when it’s said, its register and examples translated into French and English. Rated 18+, still a preview under review by native speakers in Spain.</p>
+<h2 id="dictionaries">15 dictionaries, 5 languages</h2>
+<p>Clara starts. How will Bruno answer?</p>
+<a class="button" href="bienvenue/#dicos">Browse all previews</a>
 <h3 class="kk-lang">Spanish</h3>
 <ul class="kk-dicos">
-<li class="soon"><span class="tag bk-es" translate="no">¡JODER!<i>ES</i></span><span><span>Swear words, insults, vulgarities and slang</span></span></li>
-<li class="soon"><span class="tag bk-es long" translate="no">ESpresiones<i>ES</i></span><span><span>Idioms</span></span></li>
-<li><a href="dico/?d=refranes"><span class="tag bk-es" translate="no">refranES<i>ES</i></span><span><span>Proverbs and sayings</span></span></a></li>
+<li><a href="dico/?d=joder"><span class="tag bk-es" translate="no">¡JODER!<i>ES</i></span><span><span>Insults</span><em><span>Free preview</span> · 18+ ↗</em></span></a></li>
+<li><a href="dico/?d=refranes"><span class="tag bk-es" translate="no">refranES<i>ES</i></span><span><span>Sayings</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=espresiones"><span class="tag bk-es long" translate="no">ESpresiones<i>ES</i></span><span><span>Idioms</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=locutiones"><span class="tag bk-es long" translate="no">locutiones<i>ES</i></span><span><span>Set phrases</span><em><span>Free preview</span> ↗</em></span></a></li>
 <li class="soon"><span class="tag bk-es" translate="no">TRAMPA!<i>ES</i></span><span><span>Language traps, double meanings, false friends</span></span></li>
 <li class="soon"><span class="tag bk-es" translate="no">VOSOTROS<i>ES</i></span><span><span>Verbs and conjugation</span></span></li>
-<li class="soon"><span class="tag bk-es long" translate="no">locucionES!<i>ES</i></span><span><span>Phrases and everyday turns of phrase</span><em>Coming soon</em></span></li>
 <li class="soon"><span class="tag bk-es" translate="no">¡PUES!<i>ES</i></span><span><span>Connectors and the small words of speech</span><em>Coming soon</em></span></li>
 <li class="soon"><span class="tag bk-es" translate="no">¡ANDA!<i>ES</i></span><span><span>Interjections and spontaneous reactions</span><em>Coming soon</em></span></li>
 <li class="soon"><span class="tag bk-es" translate="no">¡MOLA!<i>ES</i></span><span><span>Informal language and popular expressions</span><em>Coming soon</em></span></li>
@@ -182,24 +182,31 @@ h3.kk-lang{margin:28px 0 0;font-size:15px;letter-spacing:.08em;text-transform:up
 </ul>
 <h3 class="kk-lang">French</h3>
 <ul class="kk-dicos">
-<li class="soon"><span class="tag bk-fr" translate="no">MIEL!<i>FR</i></span><span><span>Swear words, insults, vulgarities and slang</span><em>Coming soon</em></span></li>
+<li><a href="dico/?d=miel"><span class="tag bk-fr" translate="no">MIEL!<i>FR</i></span><span><span>Insults</span><em><span>Free preview</span> · 18+ ↗</em></span></a></li>
+<li><a href="dico/?d=proverbes"><span class="tag bk-fr long" translate="no">Proverbes<i>FR</i></span><span><span>Sayings</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=expressions"><span class="tag bk-fr long" translate="no">Expressions<i>FR</i></span><span><span>Idioms</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=locutions"><span class="tag bk-fr long" translate="no">Locutions<i>FR</i></span><span><span>Set phrases</span><em><span>Free preview</span> ↗</em></span></a></li>
 </ul>
 <h3 class="kk-lang">English</h3>
 <ul class="kk-dicos">
-<li class="soon"><span class="tag bk-en" translate="no">FUQUE!<i>EN</i></span><span><span>Swear words, insults, vulgarities and slang</span><em>Coming soon</em></span></li>
+<li><a href="dico/?d=fauque"><span class="tag bk-en" translate="no">FAUQUE!<i>EN</i></span><span><span>Insults</span><em><span>Free preview</span> · 18+ ↗</em></span></a></li>
+<li><a href="dico/?d=sayings"><span class="tag bk-en" translate="no">Sayings<i>EN</i></span><span><span>Sayings</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=idioms"><span class="tag bk-en" translate="no">Idioms<i>EN</i></span><span><span>Idioms</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=setphrases"><span class="tag bk-en long" translate="no">Set Phrases<i>EN</i></span><span><span>Set phrases</span><em><span>Free preview</span> ↗</em></span></a></li>
 </ul>
 <h3 class="kk-lang">Hebrew</h3>
 <ul class="kk-dicos">
-<li class="soon"><span class="tag bk-he" translate="no">CHIT!<i>HE</i></span><span><span>Swear words, insults, vulgarities and slang</span></span></li>
+<li><a href="dico/?d=locutionshe"><span class="tag bk-he long" translate="no">צירופי מילים<i>HE</i></span><span><span>Set phrases</span><em><span>Free preview</span> ↗</em></span></a></li>
+<li><a href="dico/?d=chit"><span class="tag bk-he" translate="no">CHIT!<i>HE</i></span><span><span>Insults</span><em><span>Free preview</span> · 18+ ↗</em></span></a></li>
 </ul>
 <h3 class="kk-lang">Yiddish</h3>
 <ul class="kk-dicos">
-<li class="soon"><span class="tag bk-yi" translate="no">DREK!<i>YI</i></span><span><span>Swear words, insults, vulgarities and slang</span><em>Coming soon</em></span></li>
+<li><a href="dico/?d=drek"><span class="tag bk-yi" translate="no">DREK!<i>YI</i></span><span><span>Insults</span><em><span>Free preview</span> · 18+ ↗</em></span></a></li>
 </ul>
 <h2>Your own character</h2>
 <p>Your face, your pet or a creature you invent, insulting your friends in the language you choose.</p>
 <a class="button" href="custom/">Order a custom character ↗</a>
-<section class="app-languages"><h2>Interface: English &amp; French</h2><p>Lines in 4 languages today (Spanish, English, French, Hebrew; Kuku the cuckoo speaks all four), 10 planned. Custom characters: in the language of your choice.</p></section>
+<section class="app-languages"><h2>Interface: English &amp; French</h2></section>
 <p class="muted">For adults: crude language. Not intended for under-18s.</p>
 <section class="nl" id="newsletter" aria-labelledby="nl-title"><style>.nl{background:#222424;border-radius:20px;padding:28px 24px;margin:40px 0}.nl h2{margin:0 0 6px}.nl p{margin:0 0 16px;color:#c6c9c0}.nl-row{display:flex;gap:10px;flex-wrap:wrap}.nl-row input{flex:1 1 240px;min-width:0;padding:14px 16px;border-radius:4px;border:2px solid #3a3d38;background:#151617;color:#f4f4ef;font-size:16px}.nl-row input:focus{outline:none;border-color:#b9f478}.nl-row .button{margin:0;border:0;cursor:pointer;font-size:16px}.nl-row .button:disabled{opacity:.6}.nl-ok{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:14px;color:#c6c9c0}.nl-ok input{margin-top:3px;width:18px;height:18px;accent-color:#b9f478;flex:none}.nl-sr,.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.nl-msg{margin:12px 0 0;font-weight:700;min-height:1.2em}.nl-msg.good{color:#b9f478}.nl-msg.bad{color:#f07aa4}</style>
 <h2 id="nl-title">The NOON Tech newsletter</h2>
@@ -212,4 +219,4 @@ h3.kk-lang{margin:28px 0 0;font-size:15px;letter-spacing:.08em;text-transform:up
 <script src="../../assets/newsletter.js?v=1" defer></script>
 <div class="store" data-store="kuku"><span class="button disabled" aria-disabled="true">Coming soon</span><p>The download link will appear here when available.</p></div>
 <p><a href="../../expressions/">Expressions explained in 10 languages</a></p><p><a href="../../privacy/kuku/">Privacy information</a> · <a href="../../contact/">Contact &amp; support</a></p><script src="../../assets/store.js" defer></script>
-</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-27" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</main><footer><a class="brand small" href="../../"><img class="noon-logo" src="../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><span>Small apps. Real language.</span><nav aria-label="Footer"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy/">Privacy</a></nav></footer></div><script src="../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../assets/i18n-kuku.js?v=kuku-28" defer></script><script src="../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>

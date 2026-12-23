@@ -48,7 +48,7 @@ function safe(u){return typeof u==="string"&&/^(\.\.\/[a-z]+\/(\?[cd]=[a-z]+)?|p
 function withParams(u){return u.indexOf("../")===0?u+(u.indexOf("?")>0?"&":"?")+K.keep():u;}
 // the child profile (?age= from KUKU): anything above that age is not shown, not even found by the search
 function allowed(it){return K.age==null||(it.age||0)<=K.age;}
-function text(f,it){return [it.name&&typeof it.name==="object"?tr(it.name):it.translate?tr(it.name):it.name,tr(it.tag||""),f.id==="dicos"?tr(data.kinds[it.kind]||"")+" "+K.langName(it.lang)+" "+it.lang:"",tr(f.title)].join(" ").toLowerCase();}
+function text(f,it){return [it.sample?it.sample.lines.join(" "):"",it.name&&typeof it.name==="object"?tr(it.name):it.translate?tr(it.name):it.name,tr(it.tag||""),f.id==="dicos"?tr(data.kinds[it.kind]||"")+" "+K.langName(it.lang)+" "+it.lang:"",tr(f.title)].join(" ").toLowerCase();}
 function card(f,it){
  var c=el("article","wl-card");c.id="item-"+it.id;
  if(it.img&&/^[a-z_/]+\.(webp|png)$/.test(it.img)){var p=el("div","wl-pic"),i=el("img");i.src="../../../assets/"+it.img;i.alt="";i.loading="lazy";p.appendChild(i);c.appendChild(p);}
@@ -57,12 +57,17 @@ function card(f,it){
  if(it.say){var s=el("p","say",it.say);s.translate=false;s.lang=(it.sayLang||"es");c.appendChild(s);}
  if(it.tag)c.appendChild(el("p","tag",tr(it.tag)));
  var chips=el("div","chips"),act=el("div","act");
- if(it.free&&safe(it.free.file)){
+ if(it.free){
   chips.appendChild(chip("preview",tr("Free preview")+" · "+tr("{n} entries").replace("{n}",it.free.entries)));
-  chips.appendChild(chip(it.full==="paid"?"paid":"later",tr(it.full==="paid"?"Full edition: paid":"Full edition: coming soon")));
-  if(have[safe(it.free.file)]){var a=el("a","button",tr("Download {n} free entries").replace("{n}",it.free.entries));a.href=safe(it.free.file);a.setAttribute("download","");act.appendChild(a);}
-  else act.appendChild(el("span","button disabled",tr("Free preview coming soon")));
-  if(it.full==="paid"&&safe(it.buy)){var b=el("a","button ghost",tr("Buy the full dictionary"));b.href=withParams(safe(it.buy));act.appendChild(b);}
+  if(!it.sample||K.shop)chips.appendChild(chip(it.full==="paid"?"paid":"later",tr(it.full==="paid"?"Full edition: paid":"Full edition: coming soon")));
+  if(it.sample){
+   var link=el("a","button",tr("Read the dialogue")+" ↗");
+   link.href="../dico/?d="+it.sample.slug+"&"+K.keep();
+   act.appendChild(link);
+  }
+  if(safe(it.free.file)&&have[safe(it.free.file)]){var a=el("a","button",tr("Download {n} free entries").replace("{n}",it.free.entries));a.href=safe(it.free.file);a.setAttribute("download","");act.appendChild(a);}
+  else if(!it.sample)act.appendChild(el("span","button disabled",tr("Free preview coming soon")));
+  if(K.shop&&it.full==="paid"&&safe(it.buy)&&!it.sample){var b=el("a","button ghost",tr("Buy the full dictionary"));b.href=withParams(safe(it.buy));act.appendChild(b);}
  }else{
   var st=it.status||"later";
   chips.appendChild(chip(st==="free"?"free":st,tr(st==="free"?"Included in KUKU":st==="paid"?"Paid":"Coming soon")));
@@ -85,11 +90,11 @@ function render(){
  var h=location.hash.slice(1);if(!q&&h&&document.getElementById(h))document.getElementById(h).scrollIntoView();}
 K.ready(fetch("catalogue.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error(r.status);return r.json()})).then(function(d){
  data=d;
- var paths=[];d.families.forEach(function(f){f.items.forEach(function(it){if(it.free&&safe(it.free.file))paths.push(safe(it.free.file))})});
+ var paths=[];d.families.forEach(function(f){f.items.forEach(function(it){if(allowed(it)&&it.free&&safe(it.free.file))paths.push(safe(it.free.file))})});
  return K.files(paths).then(function(h){have=h;render();K.onLang(render);});
 }).then(function(){document.getElementById("q").addEventListener("input",render);
  document.getElementById("q").placeholder=tr("Dictionaries, characters, languages…");
 }).catch(function(){document.getElementById("catalogue").replaceChildren(el("p","wl-empty",tr("The catalogue could not be loaded. Check your connection and try again.")));});
 })();
 </script>
-<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-27" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-28" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
