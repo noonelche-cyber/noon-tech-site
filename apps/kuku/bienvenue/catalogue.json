@@ -12,7 +12,7 @@
   {
    "id": "dicos",
    "title": "Dictionaries",
-   "intro": "Read a short exchange from each dictionary. Tap to reveal Bruno’s reply.",
+   "intro": "Clara starts. Listen or reveal Bruno’s reply.",
    "items": [
     {
      "id": "noon.joder.es-ES",
@@ -52,8 +52,13 @@
         "Blödmann!",
         "Rufst du mich oder stellst du dich vor?"
        ]
+      },
+      "audio": {
+       "bruno": 1218,
+       "kuku": 3741
       }
-     }
+     },
+     "full_entries": 345
     },
     {
      "id": "noon.refranes.es-ES",
@@ -94,6 +99,10 @@
         "Besser spät als nie.",
         "Die Hochzeit war gestern."
        ]
+      },
+      "audio": {
+       "bruno": 1789,
+       "kuku": 3742
       }
      }
     },
@@ -134,6 +143,10 @@
         "Wie cool!",
         "Klar, ich zahle ja die Strafe!"
        ]
+      },
+      "audio": {
+       "bruno": 1060,
+       "kuku": 3544
       }
      }
     },
@@ -174,6 +187,10 @@
         "Schlecht gelaunt sein",
         "Schon wieder keinen Kaffee gehabt?"
        ]
+      },
+      "audio": {
+       "bruno": 1469,
+       "kuku": 3336
       }
      }
     },
@@ -215,6 +232,10 @@
         "Idiot!",
         "Ist das dein Nachname?"
        ]
+      },
+      "audio": {
+       "bruno": 907,
+       "kuku": 2925
       }
      }
     },
@@ -255,6 +276,10 @@
         "Besser spät als nie.",
         "Die Beerdigung war am Dienstag."
        ]
+      },
+      "audio": {
+       "bruno": 1535,
+       "kuku": 4002
       }
      }
     },
@@ -295,6 +320,10 @@
         "Cool!",
         "Das ist die Zugluft."
        ]
+      },
+      "audio": {
+       "bruno": 1002,
+       "kuku": 2968
       }
      }
     },
@@ -335,6 +364,10 @@
         "Die Katze aus dem Sack lassen",
         "Sie brauchte Luft."
        ]
+      },
+      "audio": {
+       "bruno": 2165,
+       "kuku": 4103
       }
      }
     },
@@ -376,6 +409,10 @@
         "Du Würstchen!",
         "Und du gibst deinen Senf dazu?"
        ]
+      },
+      "audio": {
+       "bruno": 970,
+       "kuku": 3267
       }
      }
     },
@@ -416,6 +453,10 @@
         "Besser spät als nie.",
         "Der Zug ist schon weg."
        ]
+      },
+      "audio": {
+       "bruno": 1573,
+       "kuku": 3404
       }
      }
     },
@@ -456,6 +497,10 @@
         "Echt cool!",
         "Das ist mein Kühlschrank."
        ]
+      },
+      "audio": {
+       "bruno": 1309,
+       "kuku": 3062
       }
      }
     },
@@ -496,6 +541,10 @@
         "Liebe auf den ersten Blick",
         "In den Lieferanten oder die Pizza verliebt?"
        ]
+      },
+      "audio": {
+       "bruno": 1707,
+       "kuku": 3823
       }
      }
     },
@@ -544,7 +593,11 @@
       "roman": [
        "Al ha-panim",
        "Ra'it et ha-mekhir?"
-      ]
+      ],
+      "audio": {
+       "bruno": 1084,
+       "kuku": 2802
+      }
      }
     },
     {
@@ -588,11 +641,16 @@
       "roman": [
        "khatsuf",
        "rak bikashti et haodef sheli"
-      ]
+      ],
+      "audio": {
+       "bruno": 1186,
+       "kuku": 3556
+      }
      },
      "free": {
       "entries": 30
-     }
+     },
+     "full_entries": 60
     },
     {
      "id": "noon.drek.yi",
@@ -639,7 +697,8 @@
      },
      "free": {
       "entries": 20
-     }
+     },
+     "full_entries": 60
     }
    ]
   },
@@ -651,10 +710,11 @@
     {
      "id": "kuku",
      "name": "Kuku",
-     "img": "kuku.png",
-     "say": "¡Cucú! ¿Me echabas de menos?",
+     "img": "kuku/kuku_neutral.webp",
+     "say": "¡Cucú! … ¿Qué, no saludas?",
      "tag": "The cuckoo who springs out of your screen.",
-     "status": "free"
+     "status": "free",
+     "voice": true
     },
     {
      "id": "pelusa",
@@ -663,7 +723,8 @@
      "say": "¡Hola, solecito! Tienes cara de lunes.",
      "tag": "The sweet little bunny. Not that sweet.",
      "status": "paid",
-     "buy": "../get/?c=pelusa"
+     "buy": "../get/?c=pelusa",
+     "voice": true
     },
     {
      "id": "yaya",
@@ -672,7 +733,8 @@
      "say": "Me importa un pimiento lo que digas.",
      "tag": "The grandmother who says it all.",
      "status": "paid",
-     "buy": "../get/?c=yaya"
+     "buy": "../get/?c=yaya",
+     "voice": true
     },
     {
      "id": "sancho",
@@ -681,7 +743,8 @@
      "say": "Con esa cara, ni Dulcinea te miraría.",
      "tag": "The squire, straight out of Don Quixote.",
      "status": "paid",
-     "buy": "../get/?c=sancho"
+     "buy": "../get/?c=sancho",
+     "voice": true
     },
     {
      "id": "kloetje",
@@ -690,7 +753,8 @@
      "say": "No me toques, que me despeinas.",
      "tag": "The Maine Coon diva: greedy, lazy and proud of it.",
      "status": "paid",
-     "buy": "../get/?c=kloetje"
+     "buy": "../get/?c=kloetje",
+     "voice": true
     },
     {
      "id": "david",
@@ -699,7 +763,8 @@
      "say": "Me vale gorro. Yo estoy con mi jazz.",
      "tag": "Bored stiff, cigar in hand, with a Mexican accent.",
      "status": "paid",
-     "buy": "../get/?c=david"
+     "buy": "../get/?c=david",
+     "voice": true
     },
     {
      "id": "bella",
@@ -708,7 +773,8 @@
      "say": "Huele a jamón. No me mientas, huele a jamón.",
      "tag": "The old amstaff who thinks only of food and naps.",
      "status": "paid",
-     "buy": "../get/?c=bella"
+     "buy": "../get/?c=bella",
+     "voice": true
     },
     {
      "id": "bouchon",
@@ -717,7 +783,8 @@
      "say": "¡Ni harta de vino me pongo yo eso!",
      "tag": "The zumba queen: vain, grumpy and stubborn as a mule.",
      "status": "paid",
-     "buy": "../get/?c=bouchon"
+     "buy": "../get/?c=bouchon",
+     "voice": true
     },
     {
      "id": "moods",
@@ -726,7 +793,8 @@
      "say": "Tu bocadillo estaba solito. Lo he adoptado.",
      "tag": "The puppy terrorist: your cushions never stood a chance.",
      "status": "paid",
-     "buy": "../get/?c=moods"
+     "buy": "../get/?c=moods",
+     "voice": true
     }
    ]
   },
@@ -741,7 +809,8 @@
      "img": "kuku/clara_neutral.webp",
      "say": "«Meter la pata»: equivocarse. Tú la metes mucho, cariño.",
      "tag": "Patient, warm, deadpan.",
-     "status": "free"
+     "status": "free",
+     "voice": true
     },
     {
      "id": "bruno",
@@ -749,7 +818,8 @@
      "img": "kuku/bruno_neutral.webp",
      "say": "«Cuatro gatos»: muy poca gente. Como en mis clases.",
      "tag": "Fired from maths, punished: language teacher.",
-     "status": "free"
+     "status": "free",
+     "voice": true
     },
     {
      "id": "ferula",
@@ -757,7 +827,9 @@
      "img": "kuku/ferula_neutral.webp",
      "tag": "The punishment version. 18+",
      "status": "later",
-     "age": 18
+     "age": 18,
+     "say": "«Hacer novillos»: faltar a clase. Nein. Ni lo sueñes.",
+     "voice": true
     }
    ]
   },

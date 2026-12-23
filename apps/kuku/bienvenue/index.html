@@ -29,7 +29,7 @@
 .wl-empty{color:#a7aaa1}
 .wl-search{margin:18px 0 0;display:flex;flex-direction:column;gap:6px;max-width:520px}.wl-search label{font-size:13px;color:#a7aaa1}.wl-search input{font:inherit;font-size:17px;padding:12px 14px;border-radius:10px;border:1px solid #5a5c56;background:#222424;color:#f4f4ef}
 @media(max-width:650px){.wl{padding:36px 0 110px}.wl .lead{font-size:18px}.wl-grid{grid-template-columns:1fr}}
-</style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl">
+</style><link rel="stylesheet" href="../listen.css?v=1"></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl">
 <img class="noon-wordmark wm-intro" src="../../../assets/kuku-logo.webp" width="960" height="324" alt="KUKU!" translate="no">
 <h1>Discover KUKU</h1>
 <p class="lead">Here is everything KUKU offers: dictionaries, POP! characters, teachers and your own character made from a photo. Start with what’s free.</p>
@@ -61,7 +61,7 @@ function card(f,it){
   chips.appendChild(chip("preview",tr("Free preview")+" · "+tr("{n} entries").replace("{n}",it.free.entries)));
   if(!it.sample||K.shop)chips.appendChild(chip(it.full==="paid"?"paid":"later",tr(it.full==="paid"?"Full edition: paid":"Full edition: coming soon")));
   if(it.sample){
-   var link=el("a","button",tr("Read the dialogue")+" ↗");
+   var link=el("a","button",tr(it.sample.audio?"Listen to the dialogue":"Read the dialogue")+" ↗");
    link.href="../dico/?d="+it.sample.slug+"&"+K.keep();
    act.appendChild(link);
   }
@@ -74,10 +74,12 @@ function card(f,it){
   if(st==="paid"&&safe(it.buy)){var o=el("a","button ghost",tr(f.id==="custom"?"Order":"See"));o.href=withParams(safe(it.buy));act.appendChild(o);}
  }
  if(it.age)chips.appendChild(chip("age",it.age+"+"));
+ if(it.voice)act.prepend(KukuSound.make(it.id,it.name));
  c.appendChild(chips);if(act.childNodes.length)c.appendChild(act);
  return c;}
 function render(){
  if(!data)return;
+ KukuSound.stop();
  var q=document.getElementById("q").value.trim().toLowerCase(),box=document.getElementById("catalogue"),n=0;box.replaceChildren();
  data.families.forEach(function(f){
   var items=f.items.filter(allowed).filter(function(it){return !q||text(f,it).indexOf(q)>=0});
@@ -97,4 +99,4 @@ K.ready(fetch("catalogue.json",{cache:"no-cache"}).then(function(r){if(!r.ok)thr
 }).catch(function(){document.getElementById("catalogue").replaceChildren(el("p","wl-empty",tr("The catalogue could not be loaded. Check your connection and try again.")));});
 })();
 </script>
-<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-28" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+<script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-29" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script><script src="../listen.js?v=1" defer></script></body></html>

@@ -46,13 +46,13 @@
 .exchange details strong{color:#f6a4c2}
 .exchange [dir=rtl]{text-align:right}
 .dc h1{overflow-wrap:anywhere}
-</style></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl dc">
+</style><link rel="stylesheet" href="../listen.css?v=1"></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl dc">
 <p class="eyebrow">KUKU · DICTIONARY</p>
 <h1 id="name" translate="no">KUKU</h1>
 <p class="lead" id="meta"></p>
 <div class="exchange" id="sample"></div>
 <div id="state"></div>
-<ul class="facts" id="facts"></ul>
+<div class="editions" id="facts"></div>
 <div class="act" id="act"></div>
 <p class="wl-note" hidden id="payment-note">Payment is made by card through Stripe, on a secure page. The server checks the payment with Stripe before handing over the file.</p>
 <p class="wl-note" id="test-cards" hidden>Acceptance site, Stripe test mode: no real payment. Card 4242 4242 4242 4242, any future date, any CVC.</p>
@@ -81,8 +81,15 @@ function dialogue(){
  }
  var answer=el("details");answer.open=open;
  answer.append(el("summary",null,tr("Bruno’s reply")),line(1));
- root.append(line(0),answer);
- if(!open)answer.addEventListener("toggle",function(){
+ const first=line(0);
+ if(sample.audio){
+  const bird=el("div","interjection","Kuku!");
+  const img=el("img");img.src="../../../assets/kuku/kuku_neutral.webp";img.alt="";
+  bird.prepend(img);bird.hidden=true;bird.setAttribute("role","status");
+  const play=KukuSound.make(sample.slug,item.name,{root,answer,bird,audio:sample.audio});
+  root.append(play,first,answer,bird);
+ }else root.append(first,answer);
+ answer.addEventListener("toggle",function(){
   if(answer.open)answer.scrollIntoView({block:"nearest"});
  });
 }
@@ -96,9 +103,15 @@ function render(){
  if(cancelled)st.appendChild(el("p","notice cancel",tr("Payment cancelled: nothing was charged. The free preview is still yours.")));
  if(sid&&K.shop)st.appendChild(el("p","notice",tr("Payment received. Download the full dictionary, then open it with KUKU: your favourites and your progress are kept.")));
  var f=document.getElementById("facts");f.replaceChildren();
- f.appendChild(el("li",null,"✓ "+tr(item.sample?"In the app preview · {n} entries":"Free preview: {n} entries").replace("{n}",item.free.entries)));
- if(K.shop&&item.full_entries)f.appendChild(el("li",null,"✓ "+tr("Full dictionary: {n} entries, the free ones included, with the same entries").replace("{n}",item.full_entries)));
- if(K.shop)f.appendChild(el("li",null,"✓ "+tr("Your favourites and your progress stay when you move to the full dictionary")));
+ function panel(title,body,note){
+  var box=el("section");
+  box.append(el("h2",null,title),el("p",null,body),el("small",null,note));
+  f.appendChild(box);
+ }
+ panel(tr("Free preview"),tr("In the app, {n} entries with translations and dialogues. Kuku sometimes joins in.").replace("{n}",item.free.entries),
+  tr(item.sample&&item.sample.audio?"One conversation to listen to here.":"Read the dialogue here. Audio is under review."));
+ panel("Premium",item.full_entries?tr("Full edition planned with {n} entries in total, including the preview.").replace("{n}",item.full_entries):
+  tr("More entries on this topic are planned. The final count is still open."),tr("Not yet on sale."));
  var a=document.getElementById("act");a.replaceChildren();
  if(sid&&K.shop){var g=el("a","button",tr("Download the full dictionary"));g.href=K.shop+"/download?session_id="+encodeURIComponent(sid);g.setAttribute("download","");a.appendChild(g);}
  if(have){var fr=el("a","button"+(sid?" ghost":""),tr("Download {n} free entries").replace("{n}",item.free.entries));fr.href="../bienvenue/"+item.free.file;fr.setAttribute("download","");a.appendChild(fr);}
@@ -120,4 +133,4 @@ K.ready(fetch("../bienvenue/catalogue.json",{cache:"no-cache"}).then(function(r)
  return K.files([u]).then(function(h){have=!!h[u];render();K.onLang(render);});
 });
 })();
-</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-28" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script></body></html>
+</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-29" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script><script src="../listen.js?v=1" defer></script></body></html>
