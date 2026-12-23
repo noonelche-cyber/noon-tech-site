@@ -23,3 +23,9 @@
 .kk-card .listen::before{width:clamp(9px,7cqi,12px);height:12px}
 .kk-card .button{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:305px){.kk-page .kk-chars{grid-template-columns:1fr}}
+
+.exchange .line strong:has(.speaker-face){display:flex;align-items:center;gap:8px}
+.exchange .speaker-face{width:60px;height:60px;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+ img.voicing{translate:0 var(--nod,0px);transition:translate 90ms ease-out}
+}

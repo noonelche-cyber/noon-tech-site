@@ -46,7 +46,7 @@
 .exchange details strong{color:#f6a4c2}
 .exchange [dir=rtl]{text-align:right}
 .dc h1{overflow-wrap:anywhere}
-</style><link rel="stylesheet" href="../listen.css?v=1"></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl dc">
+</style><link rel="stylesheet" href="../listen.css?v=2"></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><header><a class="brand" href="../../../" aria-label="NOON Tech home"><img class="noon-logo" src="../../../assets/noontech-logo-transparent.png?v=20260912" alt="NOON Tech" width="650" height="650"></a><nav aria-label="Main navigation"><a href="../">KUKU <span aria-hidden="true">↗</span></a><a href="../../../contact/">Say hello</a></nav><label class="language-picker"><span>Language</span><select id="site-language" aria-label="Site language"><option value="fr">Français</option><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="de">Deutsch</option></select></label></header><main id="main" class="wl dc">
 <p class="eyebrow">KUKU · DICTIONARY</p>
 <h1 id="name" translate="no">KUKU</h1>
 <p class="lead" id="meta"></p>
@@ -75,6 +75,11 @@ function dialogue(){
   var box=el("div","line"),phrase=el("p",null,sample.lines[i]);
   phrase.lang=item.lang;phrase.dir="auto";phrase.translate=false;
   box.append(el("strong",null,i?"Bruno":"Clara"),phrase);
+  if(sample.audio){
+   const face=el("img","speaker-face");
+   face.src="../../../assets/kuku/"+(i?"bruno":"clara")+"_neutral.webp";face.alt="";
+   box.querySelector("strong").prepend(face);
+  }
   if(sample.roman&&sample.roman[i])box.appendChild(el("em",null,sample.roman[i]));
   if(translation)box.appendChild(el("small",null,translation[i]));
   return box;
@@ -133,4 +138,4 @@ K.ready(fetch("../bienvenue/catalogue.json",{cache:"no-cache"}).then(function(r)
  return K.files([u]).then(function(h){have=!!h[u];render();K.onLang(render);});
 });
 })();
-</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-29" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script><script src="../listen.js?v=1" defer></script></body></html>
+</script><script src="../../../assets/i18n-extra.js?v=espresiones-1" defer></script><script src="../../../assets/i18n-kuku.js?v=kuku-29" defer></script><script src="../../../assets/i18n.js?v=noontech-domain-1" defer></script><script src="../mouths.js?v=1" defer></script><script src="../listen.js?v=2" defer></script></body></html>
