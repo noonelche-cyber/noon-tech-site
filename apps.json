@@ -89,8 +89,7 @@
     "description": "Spoken Hebrew, with expressions, pronunciation, cultural notes and games.",
     "image": "chit.png",
     "stores": {
-      "apple": "https://apps.apple.com/app/id6813421499",
-      "play": "https://play.google.com/store/apps/details?id=com.noontech.chit"
+      "apple": "https://apps.apple.com/app/id6813421499"
     },
     "includedLanguages": [
       "fr",
