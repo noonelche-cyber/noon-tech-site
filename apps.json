@@ -114,7 +114,9 @@
     "description": "Discover Spanish proverbs and what they mean in context.",
     "image": "refranes.png",
     "category": "language",
-    "status": "In development"
+    "stores": {
+      "play": "https://play.google.com/store/apps/details?id=com.noontech.refranes"
+    }
   },
   {
     "id": "nomino",
